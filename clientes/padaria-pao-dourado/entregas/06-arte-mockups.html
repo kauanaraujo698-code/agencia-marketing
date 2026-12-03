@@ -2,392 +2,263 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Pão Dourado — Artes planejadas (mockups)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pão Dourado — Artes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:wght@400;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..900,0..100,0..1&family=Manrope:wght@500;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
+/* VOICE  occasion: a bakery's party-cake campaign, warm and generous
+   IDEA   the bakery's own sign-painted shop window: gold, chocolate, strawberry
+   PICTURE each piece is a finished ad with a drawn cake, slice, box or clock as hero
+   COLOUR board in dark chocolate; pieces in honey gold, chocolate, milk cream, strawberry accent
+   TYPE   Fraunces soft heavy (sign lettering) + Manrope
+   LAYOUT presentation board: pieces in rows by format, captions beneath */
 :root{
-  --creme:#F6EEDF; --marrom:#5A3A22; --mel:#C8923A; --terracota:#B5573B;
-  --salvia:#8A9A7B; --branco:#FFFBF4; --grafite:#2E2A26;
+  --mel:#F3B229;--mel2:#E59A12;--choc:#2A170E;--choc2:#4A2A18;--leite:#FFF3DF;--leite2:#F6E3C2;
+  --morango:#E2474F;--morango2:#B8303A;--pistache:#A7BE6E;--board:#1C0F09;--boardink:#F4E6CF;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#ECE6DB;color:var(--grafite);font-family:"Nunito Sans",system-ui,sans-serif;padding:40px 48px 80px}
-h1,h2,.serif{font-family:"Fraunces",Georgia,serif;font-weight:600}
-.hand{font-family:"Caveat",cursive;font-weight:500}
-header.page{max-width:1240px;margin:0 auto 32px}
-header.page h1{font-size:34px;color:var(--marrom)}
-header.page p{margin-top:8px;font-size:15px;line-height:1.5;max-width:900px}
-.warn{margin-top:14px;background:var(--branco);border-left:4px solid var(--terracota);padding:12px 16px;font-size:14px;line-height:1.5;max-width:900px}
-.toggle{margin-top:14px;font-size:14px;display:flex;gap:8px;align-items:center;cursor:pointer}
-section{max-width:1240px;margin:48px auto 0}
-section>h2{font-size:24px;color:var(--marrom);border-bottom:2px solid var(--mel);padding-bottom:6px;margin-bottom:6px}
-section>.sub{font-size:14px;margin-bottom:20px;color:#5b524a}
-.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
-figure{display:flex;flex-direction:column;gap:8px}
-figcaption{font-size:13px;line-height:1.4;max-width:var(--w)}
-figcaption b{color:var(--marrom)}
-.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;background:#f3d9cf;color:#8a3c26;margin-left:4px}
-
-/* escala: cada peça é desenhada no tamanho real (px) e reduzida */
-.frame{width:calc(var(--pw) * var(--k));height:calc(var(--ph) * var(--k));overflow:hidden;border-radius:6px;box-shadow:0 6px 20px rgba(46,42,38,.18);position:relative;background:#fff}
-.piece{width:calc(var(--pw) * 1px);height:calc(var(--ph) * 1px);transform:scale(var(--k));transform-origin:0 0;position:relative;overflow:hidden;background:var(--creme)}
-.feed{--pw:1080;--ph:1350;--k:.3;--w:324px}
-.story{--pw:1080;--ph:1920;--k:.25;--w:270px}
-.hl{--pw:1080;--ph:1920;--k:.1}
-.card{--pw:1181;--ph:827;--k:.42;--w:496px}
-.a5{--pw:1748;--ph:2480;--k:.26;--w:454px}
-.frame{width:calc(var(--pw) * var(--k) * 1px);height:calc(var(--ph) * var(--k) * 1px)}
-
-/* foto real (placeholder) */
-.photo{position:absolute;background:
-  repeating-linear-gradient(92deg,rgba(90,58,34,.10) 0 3px,transparent 3px 46px),
-  repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 13px),
-  radial-gradient(120% 80% at 20% 0%,#e9c995 0%,#b88552 45%,#7b5232 100%);
-  display:flex;align-items:center;justify-content:center}
-.photo .ph{background:rgba(255,251,244,.88);border:4px dashed var(--marrom);border-radius:18px;padding:26px 34px;max-width:78%;text-align:center;color:var(--marrom);font-size:34px;line-height:1.3}
-.photo .ph b{display:block;font-size:26px;letter-spacing:3px;margin-bottom:8px;color:var(--terracota)}
-.photo svg.cake{position:absolute;opacity:.30}
-
-/* kit */
-.bilhete{position:absolute;background:var(--creme);border-radius:24px;box-shadow:0 8px 24px rgba(46,42,38,.13);padding:44px 56px}
-.bilhete h3{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--marrom);line-height:1.12}
-.bilhete .line{height:5px;width:180px;background:var(--mel);border-radius:3px;margin:20px 0}
-.btn{display:inline-block;background:var(--terracota);color:var(--branco);font-weight:700;border-radius:999px;padding:18px 40px;font-size:40px}
-.selo{position:absolute;width:210px;height:210px;border-radius:50%;background:var(--marrom);color:var(--creme);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:"Fraunces",Georgia,serif;font-size:34px;line-height:1.1;border:6px solid var(--mel);outline:3px solid var(--marrom)}
-.selo small{font-family:"Nunito Sans";font-size:22px;letter-spacing:4px;margin-top:6px;color:var(--mel)}
-.logo{position:absolute;display:flex;align-items:center;gap:14px;color:var(--marrom);font-family:"Fraunces",Georgia,serif;font-size:40px;background:rgba(246,238,223,.92);padding:12px 22px;border-radius:14px;border:3px dashed var(--mel)}
-.logo i{font-style:normal;font-family:"Nunito Sans";font-size:18px;letter-spacing:2px;color:var(--terracota)}
-.mini{width:100%;border-collapse:collapse;font-size:36px;color:var(--marrom)}
-.mini td{padding:10px 0;border-bottom:2px solid rgba(200,146,58,.45)}
-.mini td:last-child{text-align:right;font-weight:700}
-.stars{color:var(--mel);font-size:56px;letter-spacing:6px}
-
-/* áreas seguras */
-.safe{position:absolute;pointer-events:none;display:none;z-index:50}
-body.showsafe .safe{display:block}
-.safe.band{left:0;right:0;background:rgba(181,87,59,.28);border:3px dashed var(--terracota)}
-.safe.side{top:0;bottom:0;width:64px;background:rgba(181,87,59,.18)}
-.safe.circle{border:8px dashed var(--terracota);border-radius:50%}
-.safe.crop{border:8px dashed #2f6db5;background:transparent}
-.safe span{position:absolute;left:20px;top:10px;font:700 30px "Nunito Sans";color:#7a2b16;background:rgba(255,255,255,.8);padding:2px 10px;border-radius:6px}
-
-/* paleta */
-.swatches{display:flex;flex-wrap:wrap;gap:14px}
-.sw{width:150px;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:12.5px}
-.sw div{height:70px}
-.sw p{padding:8px 10px;line-height:1.35}
-.types{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px;background:var(--branco);padding:20px 24px;border-radius:10px}
-.types div{min-width:240px}
-.types small{display:block;font-size:12px;color:#7a6f64;margin-top:4px}
-.kitrow{display:flex;gap:26px;flex-wrap:wrap;align-items:center;margin-top:22px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--board);color:var(--boardink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100,"WONK" 0;font-weight:800;letter-spacing:-.02em;line-height:1.02}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
+header.top h1{font-size:clamp(36px,5vw,58px);color:var(--mel)}
+header.top p{margin-top:14px;max-width:60ch;color:#d9c6a8}
+.note{font-size:14px;color:#bba78a;margin-top:12px;max-width:62ch}
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.pal div{height:92px;border-radius:10px;padding:10px;display:flex;flex-direction:column;justify-content:flex-end;font-size:12.5px;line-height:1.3;font-weight:700}
+.pal small{font-weight:500;opacity:.8}
+h2.sec{font-size:clamp(26px,3vw,34px);color:var(--leite);margin-bottom:6px}
+.sub{color:#bba78a;font-size:15px;margin-bottom:26px;max-width:75ch}
+.row{display:flex;flex-wrap:wrap;gap:28px 24px;align-items:flex-start}
+figure{display:flex;flex-direction:column;gap:12px}
+figcaption{font-size:14px;line-height:1.45;color:#cdb898;width:var(--fw)}
+figcaption b{color:var(--leite);font-weight:800}
+.chk{display:inline-block;font-size:12px;font-weight:800;color:var(--choc);background:var(--mel);border-radius:4px;padding:0 6px;margin-left:4px;white-space:nowrap}
+.frame{border-radius:10px;overflow:hidden;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 14px 30px rgba(0,0,0,.45);position:relative;flex:none}
+.piece{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.abs{position:absolute}
+.pill{display:inline-flex;align-items:center;gap:16px;border-radius:999px;font-weight:800;font-family:Manrope,sans-serif;white-space:nowrap}
+.mark{display:inline-flex;align-items:center;gap:14px;font-family:Fraunces,serif;font-weight:800;font-variation-settings:"SOFT" 100;letter-spacing:-.01em;white-space:nowrap}
+.menu{width:100%;border-collapse:collapse;font-family:Manrope,sans-serif}
+.menu td{padding:18px 0;vertical-align:baseline}
+.menu td.dots{width:100%;border-bottom:4px dotted currentColor;opacity:.35}
+.menu td.v{font-weight:800;white-space:nowrap;padding-left:18px}
+.hl{display:flex;gap:26px;flex-wrap:wrap}
+.hl figure{align-items:center}
+.hl .c{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px var(--board),0 0 0 5px #6b4a33}
+.hl figcaption{width:auto;text-align:center}
+footer{color:#9c8a70;font-size:13.5px;border-top:1px solid #3a2518;padding-top:20px}
+@media(max-width:760px){header.top{grid-template-columns:1fr}.pal{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 
-<header class="page">
-  <h1>Padaria Pão Dourado — artes planejadas</h1>
-  <p>Campanha <b>“Bolo de Família”</b> (jan–mar/2027) · conceito visual <b>“Mesa de Família”</b>. Mockups gerados a partir de <code>06-arte.md</code> e dos textos finais de <code>03-copy.md</code>. Cada peça está desenhada no tamanho real em pixels e reduzida na tela.</p>
-  <div class="warn"><b>Job de teste, cliente fictício.</b> As áreas de madeira com borda tracejada marcam onde entra a <b>foto real</b>, feita pela equipe no celular (guia de fotografia, seção 7 do 06-arte.md). O logo também é um marcador: a padaria ainda não enviou o arquivo. Itens com <span class="tag">CONFIRMAR</span> só vão ao ar depois da confirmação do cliente; <code>[R$ —]</code>, <code>[N]</code> e <code>[sabor]</code> são campos a preencher.</div>
-  <label class="toggle"><input type="checkbox" id="safe"> Mostrar áreas seguras (margens que a interface do Instagram cobre e cortes da grade)</label>
-</header>
+<div class="band"><div class="wrap">
+  <header class="top">
+    <div>
+      <h1 class="d">Bolo de Família<br>campanha jan–mar 2027</h1>
+      <p>Padaria Pão Dourado, Batel. Todas as peças planejadas no <b>06-arte.md</b>, com os textos finais do <b>03-copy.md</b>, desenhadas no tamanho real e reduzidas para a apresentação.</p>
+      <p class="note">Job de teste, cliente fictício. As ilustrações mostram a composição de cada peça; na produção entram as fotos reais da padaria. O logotipo é provisório. Etiquetas <span class="chk">confirmar</span> marcam textos que dependem do cliente.</p>
+    </div>
+    <div class="pal">
+      <div style="background:var(--mel);color:var(--choc)">Mel<small>#F3B229</small></div>
+      <div style="background:var(--choc);color:var(--leite);box-shadow:inset 0 0 0 1px #4a2f20">Chocolate<small>#2A170E</small></div>
+      <div style="background:var(--leite);color:var(--choc)">Leite<small>#FFF3DF</small></div>
+      <div style="background:var(--morango);color:#fff">Morango<small>#E2474F</small></div>
+      <div style="background:var(--pistache);color:var(--choc)">Pistache<small>#A7BE6E</small></div>
+    </div>
+  </header>
+</div></div>
 
-<!-- ===================== KIT ===================== -->
-<section>
-  <h2>Kit de marca da campanha</h2>
-  <p class="sub">Paleta de apoio (as cores atuais da marca têm prioridade), fontes e elementos fixos que se repetem em todas as peças.</p>
-  <div class="swatches">
-    <div class="sw"><div style="background:#F6EEDF"></div><p><b>Creme Farinha</b><br>#F6EEDF · fundo, bilhete · 50–60%</p></div>
-    <div class="sw"><div style="background:#5A3A22"></div><p><b>Marrom Casca</b><br>#5A3A22 · títulos e texto · 15–20%</p></div>
-    <div class="sw"><div style="background:#C8923A"></div><p><b>Dourado Mel</b><br>#C8923A · só enfeite, nunca texto · 5–10%</p></div>
-    <div class="sw"><div style="background:#B5573B"></div><p><b>Terracota Forno</b><br>#B5573B · botão de ação · até 5%</p></div>
-    <div class="sw"><div style="background:#8A9A7B"></div><p><b>Verde Sálvia</b><br>#8A9A7B · apoio, salgados · até 5%</p></div>
-    <div class="sw"><div style="background:#FFFBF4;border-bottom:1px solid #eee"></div><p><b>Branco Toalha</b><br>#FFFBF4 · respiro, tabelas</p></div>
-    <div class="sw"><div style="background:#2E2A26"></div><p><b>Grafite Quente</b><br>#2E2A26 · texto miúdo</p></div>
-  </div>
-  <div class="types">
-    <div><span class="serif" style="font-size:30px;color:var(--marrom)">Bolo de Família</span><small>Títulos · Fraunces SemiBold 600 (alt.: Playfair Display)</small></div>
-    <div><span style="font-size:22px">Serve 20 pessoas · R$ —</span><small>Texto e informação · Nunito Sans 400/700 (alt.: Open Sans)</small></div>
-    <div><span class="hand" style="font-size:34px;color:var(--marrom)">receita da vó</span><small>Toque manuscrito · Caveat 500 · só palavra curta</small></div>
-  </div>
-  <div class="kitrow">
-    <div class="frame" style="--pw:640;--ph:300;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent">
-      <div class="bilhete" style="left:20px;top:20px;width:600px;height:260px"><h3 style="font-size:56px">Bilhete de receita</h3><div class="line"></div><span style="font-size:28px">texto principal de cada peça</span></div>
-    </div></div>
-    <div class="frame" style="--pw:240;--ph:240;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div class="selo" style="left:15px;top:15px">Bolo de<br>Família<small>BATEL</small></div></div></div>
-    <div class="frame" style="--pw:560;--ph:120;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div style="padding:20px"><span class="btn">Peça pelo WhatsApp</span></div></div></div>
-    <div class="frame" style="--pw:400;--ph:120;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div class="logo" style="left:20px;top:20px">Pão Dourado <i>LOGO</i></div></div></div>
-  </div>
-</section>
+<div class="band" style="padding-top:8px"><div class="wrap">
+  <h2 class="d sec">Feed 4:5 · 1080 × 1350</h2>
+  <p class="sub">Uma cor de fundo por etapa do funil: mel para apresentar a marca, leite para informar preço, morango para pedir agora. A cor dá unidade à campanha mesmo com fotos diferentes.</p>
+  <div class="row" id="feed"></div>
+</div></div>
 
-<!-- ===================== FEED ===================== -->
-<section>
-  <h2>Anúncios Meta — Feed 4:5 (1080 × 1350 px)</h2>
-  <p class="sub">Foto real ocupando o fundo, “bilhete de receita” no terço inferior, logo no canto inferior direito. Texto ocupando cerca de 20% da área (recomendação da agência).</p>
-  <div class="row">
+<div class="band"><div class="wrap">
+  <h2 class="d sec">Stories 9:16 · 1080 × 1920</h2>
+  <p class="sub">Topo e base livres para a interface do Instagram. S1 e S3 são vídeos de 6 a 15 s; aqui aparece o quadro-chave.</p>
+  <div class="row" id="story"></div>
+</div></div>
 
-    <figure class="feed"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-330px"><b>FOTO REAL</b>Mãos da confeiteira finalizando um bolo · 45° · mesa de madeira</div></div>
-      <div class="selo" style="right:64px;top:64px">Bolo de<br>Família<small>BATEL</small></div>
-      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
-        <h3 style="font-size:76px">A receita da nossa família na festa da sua.</h3>
-        <div class="line"></div>
-        <span class="hand" style="font-size:58px;color:var(--marrom)">há 8 anos no Batel</span>
-      </div>
-      <div class="logo" style="right:110px;bottom:110px">Pão Dourado <i>LOGO</i></div>
-      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
-    </div></div>
-    <figcaption><b>F1 · Receita de Família</b> — topo/meio (anúncios T1/T2).<br>“há 8 anos no Batel” <span class="tag">CONFIRMAR C</span> sem confirmação: “padaria aqui do bairro”.</figcaption></figure>
+<div class="band"><div class="wrap">
+  <h2 class="d sec">Capas de Reels</h2>
+  <p class="sub">Uma cor por série, para a grade do perfil ficar organizada. Título dentro do corte 3:4 que o perfil mostra.</p>
+  <div class="row" id="reels"></div>
+</div></div>
 
-    <figure class="feed"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-300px"><b>FOTO REAL</b>Close do corte, fatia saindo, recheio visível</div></div>
-      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
-        <span class="hand" style="font-size:66px;color:var(--terracota)">[sabor]</span>
-        <h3 style="font-size:80px;margin-top:6px">Bolo de festa com gosto de casa</h3>
-        <div class="line" style="margin-bottom:0"></div>
-      </div>
-      <div class="logo" style="right:110px;bottom:110px">Pão Dourado <i>LOGO</i></div>
-      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
-    </div></div>
-    <figcaption><b>F2 · Corte e recheio</b> — topo/meio (anúncio T1).<br>Nome do sabor oficial a confirmar.</figcaption></figure>
+<div class="band"><div class="wrap">
+  <h2 class="d sec">Destaques do perfil</h2>
+  <p class="sub">Ícones de traço único em círculos de cor sólida, na ordem da jornada de quem vai encomendar.</p>
+  <div class="hl" id="hl"></div>
+</div></div>
 
-    <figure class="feed"><div class="frame"><div class="piece">
-      <div class="photo" style="left:0;right:0;top:0;height:640px"><div class="ph" style="font-size:30px"><b>FOTO REAL</b>Bolo inteiro de cima, pratinhos em volta</div></div>
-      <div class="bilhete" style="left:64px;right:64px;top:560px;bottom:64px">
-        <h3 style="font-size:72px">Preço claro, sem surpresa</h3>
-        <div class="line"></div>
-        <table class="mini">
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-        </table>
-        <div style="margin-top:34px"><span class="btn" style="font-size:36px">Veja a tabela completa</span></div>
-      </div>
-      <div class="logo" style="right:96px;bottom:96px;font-size:30px;padding:8px 16px">Pão Dourado</div>
-      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
-    </div></div>
-    <figcaption><b>F3 · Preço claro</b> — meio (anúncio M1). <span class="tag">CONFIRMAR D</span><br>Só com a tabela de preços real. “Sem surpresa” exige a taxa de entrega informada (CDC).</figcaption></figure>
+<div class="band"><div class="wrap">
+  <h2 class="d sec">Na loja e na caixa</h2>
+  <p class="sub">Cartão de 10 × 7 cm que vai em toda encomenda, e display A5 no balcão com QR code para o WhatsApp (QR de exemplo, não escaneável).</p>
+  <div class="row" id="print"></div>
+</div></div>
 
-    <figure class="feed"><div class="frame"><div class="piece" style="background:var(--creme)">
-      <div style="position:absolute;left:64px;right:64px;top:80px">
-        <h3 class="serif" style="font-size:96px;color:var(--marrom);line-height:1.05">Pediu até meio-dia, chega hoje</h3>
-        <div class="line" style="height:6px;width:220px;background:var(--mel);margin:26px 0;border-radius:3px"></div>
-      </div>
-      <div class="photo" style="left:64px;right:64px;top:400px;height:560px;border-radius:24px"><div class="ph" style="font-size:30px"><b>FOTO REAL</b>Bolo na caixa, na mão de alguém na porta da loja</div></div>
-      <div style="position:absolute;left:64px;right:64px;top:1000px;display:flex;gap:20px;align-items:center;font-size:36px;color:var(--marrom)">
-        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#5A3A22" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <span>Sabores do cardápio fixo · Batel e bairros vizinhos</span>
-      </div>
-      <div style="position:absolute;left:64px;top:1120px"><span class="btn">Peça pelo WhatsApp</span></div>
-      <div class="logo" style="right:64px;bottom:64px;font-size:30px;padding:8px 16px">Pão Dourado</div>
-      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
-    </div></div>
-    <figcaption><b>F4 · Pediu até meio-dia</b> — fundo (anúncio F1). <span class="tag">CONFIRMAR B e E</span><br>Só publicar após confirmar horário de corte, raio e a regra mesmo dia × 48 h.</figcaption></figure>
-
-    <figure class="feed"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-360px"><b>FOTO REAL DE CLIENTE</b>Cortando o bolo · com autorização por escrito</div></div>
-      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
-        <div class="stars">★★★★★</div>
-        <p class="serif" style="font-size:52px;color:var(--marrom);margin:12px 0 6px;font-style:italic">“[citação real, até 45 caracteres]”</p>
-        <p style="font-size:32px;color:var(--grafite)">— [Nome], [bairro]</p>
-        <div class="line"></div>
-        <h3 style="font-size:64px">Aprovado pelas famílias do Batel</h3>
-      </div>
-      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
-    </div></div>
-    <figcaption><b>F5 · Na festa da sua família</b> — meio/remarketing (anúncio M2). <span class="tag">CONFIRMAR G</span><br>Depoimento real e autorizado. Nunca inventar.</figcaption></figure>
-
-  </div>
-</section>
-
-<!-- ===================== STORY ===================== -->
-<section>
-  <h2>Anúncios Meta — Story/Reels 9:16 (1080 × 1920 px)</h2>
-  <p class="sub">Topo (250 px) e base (340 px) livres de texto. S1 e S3 são vídeos de 6–15 s: aqui aparece o quadro principal e a sequência de cenas.</p>
-  <div class="row">
-
-    <figure class="story"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph"><b>VÍDEO REAL · 6–15 s</b>0–2 s: mãos espalhando cobertura (sem texto)<br>3–8 s: corte → fatia no prato<br>Final: frase + logo</div></div>
-      <div style="position:absolute;left:64px;top:330px;background:var(--creme);border-radius:999px;padding:14px 34px"><span class="hand" style="font-size:56px;color:var(--marrom)">Receita de Família</span></div>
-      <div class="bilhete" style="left:64px;right:64px;bottom:380px"><h3 style="font-size:78px">A receita da nossa família na festa da sua.</h3><div class="line"></div><span style="font-size:34px;color:var(--marrom)">Pão Dourado · Batel</span></div>
-      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
-      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres (botão nativo)</span></div>
-    </div></div>
-    <figcaption><b>S1 · Receita de Família</b> (vídeo) — topo.<br>Legenda queimada na tela; a maioria assiste sem som.</figcaption></figure>
-
-    <figure class="story"><div class="frame"><div class="piece">
-      <div class="photo" style="left:0;right:0;top:0;height:900px"><div class="ph" style="margin-top:120px"><b>FOTO REAL</b>Bolo inteiro</div></div>
-      <div class="bilhete" style="left:64px;right:64px;top:780px;bottom:380px">
-        <h3 style="font-size:96px">Serve quantos?</h3><div class="line"></div>
-        <table class="mini" style="font-size:40px">
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
-        </table>
-        <p style="font-size:36px;margin:26px 0;color:var(--marrom)">Preço claro, sem surpresa</p>
-        <span class="btn">Peça pelo WhatsApp</span>
-      </div>
-      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
-      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres</span></div>
-    </div></div>
-    <figcaption><b>S2 · Tabela</b> (imagem) — meio. <span class="tag">CONFIRMAR D</span></figcaption></figure>
-
-    <figure class="story"><div class="frame"><div class="piece" style="background:var(--marrom)">
-      <div style="position:absolute;left:64px;right:64px;top:300px">
-        <h3 class="serif" style="font-size:120px;color:var(--creme);line-height:1.02">Pediu até meio-dia, chega hoje</h3>
-      </div>
-      <div class="photo" style="left:64px;right:64px;top:820px;height:480px;border-radius:24px"><div class="ph" style="font-size:30px"><b>VÍDEO REAL · 6–10 s</b>Relógio da loja 11h50 → caixa fechando → entrega na porta</div></div>
-      <p style="position:absolute;left:64px;right:64px;top:1340px;font-size:38px;color:var(--creme)">Sabores do cardápio fixo · Batel e bairros vizinhos</p>
-      <div style="position:absolute;left:64px;top:1440px"><span class="btn">Peça pelo WhatsApp</span></div>
-      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
-      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres</span></div>
-    </div></div>
-    <figcaption><b>S3 · Mesmo dia</b> (vídeo) — fundo. <span class="tag">CONFIRMAR B e E</span></figcaption></figure>
-
-  </div>
-</section>
-
-<!-- ===================== REELS ===================== -->
-<section>
-  <h2>Capas de Reels (1080 × 1920 px)</h2>
-  <p class="sub">Título e produto no centro, dentro do corte 3:4 da grade do perfil (contorno azul nas áreas seguras). A cor da faixa identifica a série.</p>
-  <div class="row">
-    <!-- série 1 -->
-    <figure class="story"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>QUADRO DO VÍDEO</b></div></div>
-      <div style="position:absolute;left:0;right:0;top:720px;background:var(--creme);padding:40px 64px;text-align:center">
-        <span class="hand" style="font-size:56px;color:var(--terracota)">receita de família</span>
-        <h3 class="serif" style="font-size:88px;color:var(--marrom);line-height:1.05;margin-top:6px">O bolo de nozes da Tia [nome]</h3>
-      </div>
-      <div class="logo" style="left:50%;transform:translateX(-50%);top:1160px;font-size:30px;padding:8px 16px">Pão Dourado</div>
-      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
-    </div></div>
-    <figcaption><b>Série “Receita de Família”</b> — pilar 1 · faixa creme.</figcaption></figure>
-    <!-- série 2 -->
-    <figure class="story"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>QUADRO DO VÍDEO</b></div></div>
-      <div style="position:absolute;left:0;right:0;top:720px;background:var(--marrom);padding:40px 64px;text-align:center">
-        <span class="hand" style="font-size:56px;color:var(--mel)">sem complicação</span>
-        <h3 class="serif" style="font-size:92px;color:var(--creme);line-height:1.05;margin-top:6px">Como pedir em 4 passos</h3>
-      </div>
-      <div class="logo" style="left:50%;transform:translateX(-50%);top:1120px;font-size:30px;padding:8px 16px">Pão Dourado</div>
-      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
-    </div></div>
-    <figcaption><b>Série “Festa sem complicação”</b> — pilar 2 · faixa marrom.</figcaption></figure>
-    <!-- série 3 -->
-    <figure class="story"><div class="frame"><div class="piece">
-      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>FOTO DE CLIENTE (autorizada)</b></div></div>
-      <div style="position:absolute;left:0;right:0;top:720px;background:var(--salvia);padding:40px 64px;text-align:center">
-        <span class="hand" style="font-size:56px;color:var(--branco)">na festa de vocês</span>
-        <h3 class="serif" style="font-size:80px;color:var(--branco);line-height:1.05;margin-top:6px">Os 80 anos da Dona [nome]</h3>
-      </div>
-      <div class="logo" style="left:50%;transform:translateX(-50%);top:1160px;font-size:30px;padding:8px 16px">Pão Dourado</div>
-      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
-    </div></div>
-    <figcaption><b>Série “Na festa da sua família”</b> — pilar 3 · faixa sálvia.</figcaption></figure>
-  </div>
-</section>
-
-<!-- ===================== DESTAQUES ===================== -->
-<section>
-  <h2>Destaques do Instagram</h2>
-  <p class="sub">Arquivo 1080 × 1920; o Instagram mostra só o círculo central. Fundo creme, ícone de linha marrom, sem texto (o nome fica embaixo).</p>
-  <div class="row" id="highlights" style="gap:34px"></div>
-</section>
-
-<!-- ===================== CARTÃO ===================== -->
-<section>
-  <h2>Cartão manuscrito — vai em toda encomenda (10 × 7 cm)</h2>
-  <p class="sub">Papel kraft ou pólen 240–300 g, fosco. Frente impressa; no verso, metade para escrever à mão e metade com QR para avaliação no Google.</p>
-  <div class="row">
-    <figure class="card"><div class="frame"><div class="piece" style="background:#E7D3AE">
-      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 120px">
-        <p class="serif" style="font-size:66px;color:var(--marrom);line-height:1.18">Feito com a receita da nossa família para a festa da sua.</p>
-        <div style="height:5px;width:200px;background:var(--mel);border-radius:3px;margin:40px 0 34px"></div>
-        <div class="logo" style="position:static;font-size:34px;padding:8px 18px">Pão Dourado</div>
-      </div>
-    </div></div><figcaption><b>Frente</b> (impressa).</figcaption></figure>
-
-    <figure class="card"><div class="frame"><div class="piece" style="background:#E7D3AE">
-      <div style="position:absolute;left:70px;top:90px;width:620px">
-        <p class="hand" style="font-size:50px;color:#3b3a6b;line-height:72px;background:repeating-linear-gradient(transparent 0 70px,rgba(200,146,58,.45) 70px 72px)">Mariana, esse bolo saiu do nosso forno com muito carinho. Que ele vire uma boa lembrança da festa! Joana, da Pão Dourado.</p>
-        <p style="font-size:22px;color:#7a6f64;margin-top:20px">↑ exemplo de texto escrito à mão (variação 2 do 03-copy.md)</p>
-      </div>
-      <div style="position:absolute;right:70px;top:80px;width:380px;text-align:center;color:var(--grafite)">
-        <div class="qr" style="width:300px;height:300px;margin:0 auto"></div>
-        <p style="font-weight:700;font-size:32px;margin-top:22px;color:var(--marrom)">Gostou? Conta pra gente!</p>
-        <p style="font-size:23px;line-height:1.35;margin-top:10px">Marque @paodourado nas fotos da festa e deixe sua avaliação no Google</p>
-        <p style="font-size:21px;line-height:1.35;margin-top:12px;font-style:italic">Obrigada por deixar a gente fazer parte desse dia.</p>
-      </div>
-    </div></div><figcaption><b>Verso</b> — QR para avaliação no Google (mín. 2,5 × 2,5 cm). Caneta marrom ou preta, 0,5–0,8 mm.</figcaption></figure>
-  </div>
-</section>
-
-<!-- ===================== BALCÃO ===================== -->
-<section>
-  <h2>Display de balcão A5 com QR code (14,8 × 21 cm)</h2>
-  <p class="sub">Ao lado do caixa e da vitrine de bolos, em suporte acrílico em L ou cavalete de madeira.</p>
-  <div class="row">
-    <figure class="a5"><div class="frame"><div class="piece">
-      <div style="position:absolute;left:120px;right:120px;top:120px">
-        <h3 class="serif" style="font-size:170px;color:var(--marrom);line-height:1">Tem festa chegando?</h3>
-        <p style="font-size:56px;margin-top:34px;line-height:1.3;color:var(--grafite)">Bolos e tortas, doces e salgadas, sob encomenda, com as receitas da nossa família.</p>
-      </div>
-      <div class="photo" style="left:0;right:0;top:640px;height:640px"><div class="ph"><b>FOTO REAL</b>Bolo inteiro</div></div>
-      <div style="position:absolute;left:120px;right:120px;top:1340px;background:var(--branco);border-radius:24px;padding:36px 50px">
-        <p class="serif" style="font-size:66px;color:var(--marrom)">Serve quantos?</p>
-        <table class="mini" style="font-size:44px;margin-top:10px">
-          <tr style="font-weight:700;color:var(--grafite)"><td>Tamanho</td><td style="text-align:center">Serve</td><td>Preço</td></tr>
-          <tr><td>[P]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
-          <tr><td>[M]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
-          <tr><td>[G]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
-          <tr><td>Torta salgada</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
-        </table>
-      </div>
-      <div style="position:absolute;left:120px;right:120px;top:1920px;display:flex;gap:50px;align-items:center">
-        <div class="qr" style="width:340px;height:340px;flex:none;border:20px solid #fff"></div>
-        <div>
-          <p style="font-size:60px;font-weight:700;color:var(--marrom);line-height:1.15">Aponte a câmera e encomende pelo WhatsApp</p>
-          <p style="font-size:40px;margin-top:16px">(ou peça aqui mesmo, no balcão, que a gente anota)</p>
-          <p style="font-size:38px;margin-top:26px;line-height:1.35">⏱ Pediu até meio-dia, chega hoje (sabores do cardápio fixo)<br>Bolos personalizados: [48 h] de antecedência</p>
-        </div>
-      </div>
-      <p style="position:absolute;left:120px;right:520px;bottom:50px;font-size:30px;color:var(--grafite)">Informações sobre alérgenos com a nossa equipe. Nossos bolos contêm [glúten, lactose, ovos]. · @paodourado</p>
-      <div class="logo" style="right:120px;bottom:40px;font-size:40px">Pão Dourado</div>
-    </div></div>
-    <figcaption><b>Display A5</b> — <span class="tag">CONFIRMAR D</span><span class="tag">B e E</span><span class="tag">F</span><br>QR estático para <code>wa.me/55DDDNUMERO?text=Oi! Vi o cartaz na loja…</code> (marca a origem “Balcão”). Testar em 3 celulares depois de impresso.</figcaption></figure>
-  </div>
-</section>
+<div class="band"><div class="wrap"><footer>Pão Dourado · campanha “Bolo de Família” · direção de arte (job de teste). Fontes: Fraunces e Manrope (Google Fonts).</footer></div></div>
 
 <script>
-document.getElementById('safe').addEventListener('change',e=>document.body.classList.toggle('showsafe',e.target.checked));
+{
+/* ---------- ilustrações ---------- */
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 
-// QR de exemplo (padrão decorativo, NÃO escaneável)
-document.querySelectorAll('.qr').forEach(el=>{
-  const n=25,c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d');
-  x.fillStyle='#fff';x.fillRect(0,0,n,n);x.fillStyle='#2E2A26';
-  let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
-  for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(r()>.52)x.fillRect(i,j,1,1);
-  [[0,0],[n-7,0],[0,n-7]].forEach(([a,b])=>{x.fillStyle='#2E2A26';x.fillRect(a,b,7,7);x.fillStyle='#fff';x.fillRect(a+1,b+1,5,5);x.fillStyle='#2E2A26';x.fillRect(a+2,b+2,3,3)});
-  el.style.background=`url(${c.toDataURL()}) center/100% 100% no-repeat`;el.style.imageRendering='pixelated';
-  el.style.position='relative';
-  el.insertAdjacentHTML('beforeend','<span style="position:absolute;inset:auto 0 -1.6em 0;font-size:12px;color:#7a6f64">QR de exemplo</span>');
-});
+function cake(o={}){
+  const {body='#FFF3DF',shade='#EBD3AE',drip='#4A2A18',top='berries',stand=true}=o;
+  const id='c'+Math.round(rnd()*1e8);
+  seed=o.seed||7;
+  const x0=70,x1=330,yt=150,yb=300,rx=130,ry=34;
+  let d=`M${x0},${yt}`;
+  for(let x=x0;x<=x1-13;x+=26){const L=18+rnd()*46;d+=` L${x},${yt+8} q6,${L} 13,${L} q7,0 7,-${L-4}`}
+  d+=` L${x1},${yt} Z`;
+  let topping='';
+  if(top==='berries'){for(let i=0;i<9;i++){const a=i/9*Math.PI*2,cx=200+Math.cos(a)*95,cy=yt-4+Math.sin(a)*22,r=13+rnd()*4;topping+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#C92F3C"/><circle cx="${cx-4}" cy="${cy-5}" r="3.5" fill="#fff" opacity=".7"/><path d="M${cx-5},${cy-r+2} l5,-7 l5,7" fill="#6E8F3A"/>`}}
+  if(top==='candles'){for(let i=0;i<5;i++){const cx=130+i*35,h=60+(i%2)*14;topping+=`<rect x="${cx-6}" y="${yt-h-4}" width="12" height="${h}" rx="4" fill="#fff"/><path d="M${cx-6},${yt-h+10} l12,-8 M${cx-6},${yt-h+30} l12,-8 M${cx-6},${yt-h+50} l12,-8" stroke="#E2474F" stroke-width="5"/><path d="M${cx},${yt-h-36} c10,14 8,24 0,26 c-8,-2 -10,-12 0,-26z" fill="#F3B229"/><path d="M${cx},${yt-h-24} c4,6 3,10 0,12 c-3,-2 -4,-6 0,-12z" fill="#fff"/>`}}
+  if(top==='sprinkles'){const cs=['#E2474F','#A7BE6E','#F3B229','#fff','#7EC8E3'];for(let i=0;i<60;i++){const a=rnd()*Math.PI*2,r=rnd(),cx=200+Math.cos(a)*112*r,cy=yt+Math.sin(a)*28*r;topping+=`<rect x="${cx}" y="${cy}" width="11" height="4" rx="2" fill="${cs[i%5]}" transform="rotate(${rnd()*180} ${cx} ${cy})"/>`}}
+  if(top==='nuts'){for(let i=0;i<10;i++){const a=i/10*Math.PI*2,cx=200+Math.cos(a)*96,cy=yt-2+Math.sin(a)*23;topping+=`<path d="M${cx-10},${cy} c0,-12 20,-12 20,0 c0,10 -20,10 -20,0z" fill="#B97A3F"/><path d="M${cx-6},${cy-2} q6,-5 12,0" stroke="#7A4A22" stroke-width="2.5" fill="none"/>`}}
+  return `<svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%">
+  <defs><linearGradient id="${id}g" x1="0" x2="1"><stop offset="0" stop-color="${body}"/><stop offset=".55" stop-color="${body}"/><stop offset="1" stop-color="${shade}"/></linearGradient></defs>
+  ${stand?`<ellipse cx="200" cy="392" rx="120" ry="14" fill="#000" opacity=".18"/><path d="M180,330 h40 l14,58 h-68z" fill="#E9E1D6"/><path d="M200,330 h20 l14,58 h-34z" fill="#CFC4B5"/><ellipse cx="200" cy="326" rx="168" ry="30" fill="#CFC4B5"/><ellipse cx="200" cy="318" rx="168" ry="30" fill="#F4EEE6"/>`:`<ellipse cx="200" cy="318" rx="160" ry="26" fill="#000" opacity=".16"/>`}
+  <path d="M${x0},${yt} V${yb} A${rx},${ry} 0 0 0 ${x1},${yb} V${yt}z" fill="url(#${id}g)"/>
+  <path d="M${x0+18},${yt+70} V${yb-10}" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+  <path d="${d}" fill="${drip}"/>
+  <ellipse cx="200" cy="${yt}" rx="${rx}" ry="${ry}" fill="${drip}"/>
+  <ellipse cx="170" cy="${yt-10}" rx="70" ry="10" fill="#fff" opacity=".16"/>
+  ${topping}</svg>`;
+}
+function slice(o={}){
+  const {sponge='#E8B766',fill='#7A3B22',frost='#FFF3DF',drip='#4A2A18'}=o;
+  seed=17;
+  return `<svg viewBox="0 0 400 320" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%">
+  <ellipse cx="200" cy="286" rx="190" ry="26" fill="#000" opacity=".2"/>
+  <ellipse cx="200" cy="272" rx="190" ry="34" fill="#F4EEE6"/><ellipse cx="200" cy="268" rx="150" ry="22" fill="#E9E1D6"/>
+  <path d="M40,120 L360,96 L360,250 L40,262z" fill="${sponge}"/>
+  <path d="M40,150 L360,128 L360,150 L40,174z M40,200 L360,180 L360,202 L40,226z" fill="${fill}"/>
+  ${Array.from({length:30},()=>{const x=50+rnd()*300,y=140+rnd()*110;return `<circle cx="${x}" cy="${y}" r="${2+rnd()*3}" fill="#fff" opacity=".25"/>`}).join('')}
+  <path d="M40,120 L360,96 L360,108 L40,134z" fill="${frost}"/>
+  <path d="M40,120 L330,60 L360,96 L40,120z" fill="${drip}"/>
+  <path d="M60,118 q4,22 10,22 q6,0 6,-24 M120,113 q4,30 10,30 q6,0 6,-32 M200,107 q4,18 10,18 q6,0 6,-20 M270,101 q4,26 10,26 q6,0 6,-28" fill="${drip}"/>
+  <circle cx="300" cy="78" r="16" fill="#C92F3C"/><circle cx="295" cy="72" r="4" fill="#fff" opacity=".7"/>
+  <rect x="354" y="96" width="6" height="154" fill="#000" opacity=".12"/></svg>`;
+}
+function box(){return `<svg viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%">
+  <ellipse cx="200" cy="350" rx="170" ry="20" fill="#000" opacity=".2"/>
+  <path d="M60,150 L200,200 L200,350 L60,300z" fill="#F6E3C2"/><path d="M340,150 L200,200 L200,350 L340,300z" fill="#E2C89C"/>
+  <path d="M60,150 L200,100 L340,150 L200,200z" fill="#FFF3DF"/>
+  <path d="M130,125 L270,175 M270,125 L130,175" stroke="#E2474F" stroke-width="16"/>
+  <path d="M130,175 L130,325 M270,175 L270,325" stroke="#B8303A" stroke-width="16"/>
+  <path d="M200,150 c-40,-50 -80,-20 -40,6 M200,150 c40,-50 80,-20 40,6" fill="none" stroke="#E2474F" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="200" cy="150" r="12" fill="#B8303A"/>
+  <g transform="translate(70 230) skewY(20)"><rect width="56" height="40" rx="8" fill="#F3B229"/><circle cx="28" cy="20" r="11" fill="#2A170E"/></g></svg>`}
+function clock(){let t='';for(let i=0;i<12;i++){t+=`<rect x="196" y="40" width="8" height="${i%3?18:30}" rx="4" fill="#2A170E" transform="rotate(${i*30} 200 200)"/>`}
+  return `<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%"><circle cx="208" cy="210" r="180" fill="#000" opacity=".18"/><circle cx="200" cy="200" r="180" fill="#2A170E"/><circle cx="200" cy="200" r="160" fill="#FFF3DF"/>${t}
+  <rect x="193" y="72" width="14" height="140" rx="7" fill="#2A170E" transform="rotate(-5 200 200)"/><rect x="194" y="104" width="12" height="104" rx="6" fill="#2A170E"/><circle cx="200" cy="200" r="16" fill="#E2474F"/></svg>`}
+function stars(n=5,c='#F3B229',s=54){return Array.from({length:n},()=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z" fill="${c}"/></svg>`).join('')}
+function qr(px){const n=25,c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,n,n);x.fillStyle='#2A170E';let s=5;const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(r()>.5)x.fillRect(i,j,1,1);[[0,0],[n-7,0],[0,n-7]].forEach(([a,b])=>{x.fillStyle='#2A170E';x.fillRect(a,b,7,7);x.fillStyle='#fff';x.fillRect(a+1,b+1,5,5);x.fillStyle='#2A170E';x.fillRect(a+2,b+2,3,3)});return `<div style="flex:none;width:${px}px;height:${px}px;background:#fff url(${c.toDataURL()}) center/86% no-repeat;image-rendering:pixelated;border-radius:${px/14}px"></div>`}
+const logo=(sz,ink='#2A170E',sun='#F3B229')=>`<span class="mark" style="font-size:${sz}px;color:${ink}"><svg width="${sz*1.25}" height="${sz*1.25}" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="${sun}"/><path d="M9 24c0-7 5-12 11-12s11 5 11 12z" fill="${ink}"/><path d="M15 17l2 5M20 15v6M25 17l-2 5" stroke="${sun}" stroke-width="2.2" stroke-linecap="round"/></svg>Pão Dourado</span>`;
+const pill=(t,bg='#E2474F',fg='#fff',fs=40)=>`<span class="pill" style="background:${bg};color:${fg};font-size:${fs}px;padding:${fs*.5}px ${fs*1.1}px"><svg width="${fs}" height="${fs}" viewBox="0 0 24 24" fill="none" stroke="${fg}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>${t}</span>`;
+const menu=(rows,fs)=>`<table class="menu" style="font-size:${fs}px">${rows.map(([a,b])=>`<tr><td style="white-space:nowrap"><b>${a}</b> <span style="opacity:.7">· serve ${b}</span></td><td class="dots"></td><td class="v">R$ —</td></tr>`).join('')}</table>`;
 
-// Destaques
-const icons={
+/* ---------- peças ---------- */
+function frame(w,h,k,inner,bg,cap){return `<figure style="--fw:${Math.round(w*k)}px"><div class="frame" style="width:${w*k}px;height:${h*k}px"><div class="piece grain" style="width:${w}px;height:${h}px;transform:scale(${k});background:${bg}">${inner}</div></div><figcaption>${cap}</figcaption></figure>`}
+const F=(inner,bg,cap)=>frame(1080,1350,.3,inner,bg,cap), S=(inner,bg,cap)=>frame(1080,1920,.25,inner,bg,cap);
+
+document.getElementById('feed').innerHTML=[
+F(`<h3 class="d abs" style="left:80px;top:90px;width:900px;font-size:104px;color:var(--choc)">A receita da nossa família na festa da sua.</h3>
+  <p class="abs" style="left:84px;top:470px;font:600 56px Caveat,cursive;color:var(--choc2)">há 8 anos aqui no Batel</p>
+  <div class="abs" style="left:170px;right:170px;bottom:120px">${cake({top:'berries',seed:3})}</div>
+  <div class="abs" style="left:80px;bottom:64px">${logo(40)}</div>`,
+ 'var(--mel)','<b>F1 · Receita de Família</b> · topo/meio. Foto real: mãos finalizando o bolo. “8 anos” <span class="chk">confirmar C</span>'),
+F(`<p class="abs" style="left:80px;top:90px;font:600 64px Caveat,cursive;color:var(--mel)">brigadeiro com morango</p>
+  <div class="abs" style="left:40px;right:40px;top:250px">${slice({})}</div>
+  <h3 class="d abs" style="left:80px;top:1020px;width:920px;font-size:100px;color:var(--leite)">Bolo de festa com gosto de casa</h3>
+  <div class="abs" style="right:80px;top:100px">${logo(34,'#FFF3DF')}</div>`,
+ 'var(--choc)','<b>F2 · Corte e recheio</b> · topo/meio. Foto real: close do corte com a fatia saindo. Sabor ilustrativo.'),
+F(`<h3 class="d abs" style="left:80px;top:90px;width:900px;font-size:96px;color:var(--choc)">Preço claro, sem surpresa</h3>
+  <div class="abs" style="left:80px;right:80px;top:330px;color:var(--choc)">${menu([['Pequeno','10'],['Médio','20'],['Grande','35']],46)}</div>
+  <div class="abs" style="left:80px;top:720px">${pill('Veja a tabela completa')}</div>
+  <div class="abs" style="right:-70px;bottom:-50px;width:600px">${cake({top:'sprinkles',seed:9,stand:false,body:'#F6E3C2'})}</div>
+  <div class="abs" style="left:80px;bottom:64px">${logo(36)}</div>`,
+ 'var(--leite)','<b>F3 · Preço claro</b> · meio. Preços e porções reais <span class="chk">confirmar D</span>; “sem surpresa” só com a taxa de entrega informada.'),
+F(`<h3 class="d abs" style="left:80px;top:90px;width:940px;font-size:122px;color:#fff">Pediu até meio-dia, chega hoje.</h3>
+  <div class="abs" style="left:70px;top:560px;width:420px">${clock()}</div>
+  <div class="abs" style="left:450px;top:540px;width:580px">${box()}</div>
+  <p class="abs" style="left:80px;top:1040px;font:700 38px Manrope;color:#FFE1E2">Sabores do cardápio fixo · Batel e bairros vizinhos</p>
+  <div class="abs" style="left:80px;bottom:72px">${pill('Peça pelo WhatsApp','#FFF3DF','#B8303A')}</div>`,
+ 'var(--morango)','<b>F4 · Pediu até meio-dia</b> · fundo. Só no ar após confirmar horário, bairros e a regra mesmo dia × 48 h <span class="chk">confirmar B e E</span>'),
+F(`<div class="abs d" style="left:64px;top:0;font-size:420px;color:var(--mel);line-height:1">“</div>
+  <p class="d abs" style="left:80px;top:290px;width:920px;font-size:86px;color:var(--leite);font-weight:700">O bolo acabou antes dos salgados.</p>
+  <p class="abs" style="left:84px;top:500px;font:700 40px Manrope;color:var(--mel)">Ana, Água Verde</p>
+  <div class="abs" style="left:80px;top:580px;display:flex;gap:10px">${stars()}</div>
+  <div class="abs" style="right:-90px;bottom:-40px;width:640px">${cake({top:'candles',seed:4,drip:'#E2474F'})}</div>
+  <h3 class="d abs" style="left:80px;bottom:170px;width:440px;font-size:64px;color:var(--leite)">Aprovado pelas famílias do Batel</h3>
+  <div class="abs" style="left:80px;bottom:64px">${logo(32,'#FFF3DF')}</div>`,
+ 'var(--choc)','<b>F5 · Na festa da sua família</b> · remarketing. Citação e nome são exemplo: usar só depoimento real e autorizado <span class="chk">confirmar G</span>')
+].join('');
+
+document.getElementById('story').innerHTML=[
+S(`<p class="abs" style="left:80px;top:290px;font:600 66px Caveat,cursive;color:var(--choc2)">receita de família</p>
+  <h3 class="d abs" style="left:80px;top:380px;width:920px;font-size:124px;color:var(--choc)">A receita da nossa família na festa da sua.</h3>
+  <div class="abs" style="left:220px;right:220px;top:890px">${cake({top:'nuts',seed:12,body:'#F6E3C2',drip:'#7A3B22'})}</div>
+  <div class="abs" style="left:80px;top:830px">${logo(42)}</div>`,
+ 'var(--mel)','<b>S1 · Receita de Família</b> · vídeo, topo. Mãos espalhando a cobertura, corte, fatia no prato; frase no quadro final.'),
+S(`<h3 class="d abs" style="left:80px;top:300px;font-size:150px;color:var(--choc)">Serve quantos?</h3>
+  <div class="abs" style="left:80px;right:80px;top:540px;color:var(--choc)">${menu([['Pequeno','10'],['Médio','20'],['Grande','35']],52)}<p style="margin-top:28px;font:700 40px Manrope;opacity:.75">Preço claro, sem surpresa.</p></div>
+  <div class="abs" style="left:220px;right:220px;top:880px">${slice({})}</div>
+  <div class="abs" style="left:80px;bottom:400px">${pill('Peça pelo WhatsApp','#E2474F','#fff',44)}</div>`,
+ 'var(--leite)','<b>S2 · Tabela</b> · meio. Porções e preços reais <span class="chk">confirmar D</span>'),
+S(`<h3 class="d abs" style="left:80px;top:300px;width:920px;font-size:150px;color:#fff">Pediu até meio-dia, chega hoje.</h3>
+  <div class="abs" style="left:280px;top:720px;width:520px">${box()}</div>
+  <p class="abs" style="left:80px;top:1260px;font:700 42px/1.35 Manrope;color:#FFE1E2">Sabores do cardápio fixo<br>Batel e bairros vizinhos</p>
+  <div class="abs" style="left:80px;bottom:400px">${pill('Peça pelo WhatsApp','#FFF3DF','#B8303A',44)}</div>`,
+ 'var(--morango)','<b>S3 · Mesmo dia</b> · vídeo, fundo. Relógio 11h50, caixa fechando, entrega na porta <span class="chk">confirmar B e E</span>')
+].join('');
+
+const R=(bg,ink,tag,title,ill,cap)=>S(`<p class="abs" style="left:80px;top:360px;font:600 72px Caveat,cursive;color:${ink};opacity:.85">${tag}</p>
+   <h3 class="d abs" style="left:80px;top:460px;width:920px;font-size:136px;color:${ink}">${title}</h3>
+   <div class="abs" style="left:110px;right:110px;bottom:300px">${ill}</div>`,bg,cap);
+document.getElementById('reels').innerHTML=[
+ R('var(--mel)','#2A170E','receita de família','O bolo de nozes da Tia Lena',cake({top:'nuts',seed:21,body:'#F6E3C2',drip:'#7A3B22'}),'<b>Receita de Família</b> · pilar 1, mel. Nome de exemplo.'),
+ R('var(--choc)','#FFF3DF','sem complicação','Como pedir em 4 passos',`<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px">${['Escolha o sabor','Diga quantas pessoas','Combine a data','Receba em casa'].map((t,i)=>`<div style="background:#4A2A18;border-radius:28px;padding:34px;color:#FFF3DF;min-height:250px"><div class="d" style="font-size:96px;color:#F3B229">${i+1}</div><div style="font:700 42px/1.2 Manrope;margin-top:8px">${t}</div></div>`).join('')}</div>`,'<b>Festa sem complicação</b> · pilar 2, chocolate'),
+ R('var(--pistache)','#2A170E','na festa de vocês','Os 80 anos da Dona Cida',cake({top:'candles',seed:30,drip:'#E2474F'}),'<b>Na festa da sua família</b> · pilar 3, pistache. Nome de exemplo.')
+].join('');
+
+const ic={
  'Encomendas':'<path d="M5 20h14v-7H5z"/><path d="M5 16c2 1.5 4-1.5 7 0s5-1.5 7 0"/><path d="M12 13V9"/><path d="M12 7c-1-1 0-2.5 0-3 0 .5 1 2 0 3z"/>',
- 'Tabela':'<path d="M4 18 12 6l8 12z"/><path d="M4 18h16"/><text x="14.5" y="22.5" font-size="6" fill="#5A3A22" stroke="none" font-family="Nunito Sans" font-weight="700">R$</text>',
+ 'Tabela':'<path d="M4 18 12 6l8 12z"/><path d="M4 18h16"/><path d="M9 13h6"/>',
  'Entrega':'<path d="M6 9h12l-1 11H7z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/>',
  'Clientes':'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
- 'Receitas':'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h4"/><path d="M15 17c2-3 4-2 4-2s-1 3-4 2z" stroke="#8A9A7B"/>',
- 'A Padaria':'<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/>'
-};
-const hl=document.getElementById('highlights');
-for(const [nome,svg] of Object.entries(icons)){
-  hl.insertAdjacentHTML('beforeend',`<figure style="align-items:center">
-   <div style="width:108px;height:108px;border-radius:50%;background:var(--creme);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff,0 0 0 4px #cbbfae">
-     <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#5A3A22" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></div>
-   <figcaption style="text-align:center">${nome}${nome==='A Padaria'?'<br><small>(opcional)</small>':''}</figcaption></figure>`);
+ 'Receitas':'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h4"/>',
+ 'A Padaria':'<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/>'};
+const hc=[['#F3B229','#2A170E'],['#FFF3DF','#2A170E'],['#E2474F','#fff'],['#A7BE6E','#2A170E'],['#4A2A18','#F3B229'],['#F3B229','#2A170E']];
+document.getElementById('hl').innerHTML=Object.entries(ic).map(([n,p],i)=>`<figure><div class="c" style="background:${hc[i][0]}"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="${hc[i][1]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${p}</svg></div><figcaption>${n}</figcaption></figure>`).join('');
+
+const card=(inner,bg,cap)=>frame(1181,827,.4,inner,bg,cap);
+document.getElementById('print').innerHTML=[
+ card(`<div class="abs" style="left:70px;top:70px">${logo(40)}</div>
+  <h3 class="d abs" style="left:70px;top:230px;width:620px;font-size:74px;color:var(--choc)">Feito com a receita da nossa família para a festa da sua.</h3>
+  <div class="abs" style="right:-30px;bottom:-50px;width:500px">${cake({top:'berries',seed:5})}</div>`,
+  'var(--mel)','<b>Cartão · frente</b> · 10 × 7 cm, papel fosco 300 g.'),
+ card(`<p class="abs" style="left:70px;top:70px;width:620px;font:600 54px/78px Caveat,cursive;color:#2b3a7a;background:repeating-linear-gradient(transparent 0 76px,rgba(42,23,14,.18) 76px 78px)">Mariana, esse bolo saiu do nosso forno com muito carinho. Que ele vire uma boa lembrança da festa!<br>Joana, da Pão Dourado</p>
+  <div class="abs" style="right:70px;top:60px;width:340px;color:var(--choc)">${qr(300)}<p class="d" style="font-size:40px;margin-top:22px">Gostou? Conta pra gente!</p><p style="font:500 25px/1.4 Manrope;margin-top:10px">Marque @paodourado nas fotos da festa e deixe sua avaliação no Google.</p></div>`,
+  'var(--leite)','<b>Cartão · verso</b> · escrito à mão pela equipe (nomes de exemplo). QR para avaliação no Google.'),
+ frame(1748,2480,.25,`<div class="abs" style="left:0;right:0;top:0;height:1240px;background:var(--mel)"></div>
+  <div class="abs" style="left:110px;top:110px">${logo(54)}</div>
+  <h3 class="d abs" style="left:110px;top:300px;width:1000px;font-size:220px;color:var(--choc)">Tem festa chegando?</h3>
+  <p class="abs" style="left:116px;top:820px;width:820px;font:700 56px/1.3 Manrope;color:var(--choc2)">Bolos e tortas, doces e salgadas, sob encomenda, com as receitas da nossa família.</p>
+  <div class="abs" style="right:60px;top:500px;width:740px">${cake({top:'berries',seed:8})}</div>
+  <div class="abs" style="left:110px;right:110px;top:1330px;color:var(--choc)"><p class="d" style="font-size:90px">Serve quantos?</p>${menu([['Pequeno','10'],['Médio','20'],['Grande','35'],['Torta salgada','25']],56)}</div>
+  <div class="abs" style="left:110px;right:110px;top:2000px;display:flex;gap:60px;align-items:center;color:var(--choc)">${qr(330)}<div><p class="d" style="font-size:76px">Aponte a câmera e encomende pelo WhatsApp</p><p style="font:700 40px/1.35 Manrope;margin-top:18px;opacity:.8">Pediu até meio-dia, chega hoje (sabores do cardápio fixo). Personalizados: 48 h.</p></div></div>
+  <p class="abs" style="left:110px;bottom:46px;font:500 30px Manrope;color:var(--choc);opacity:.7">Alérgenos: consulte a nossa equipe · @paodourado</p>`,
+  'var(--leite)','<b>Display de balcão A5</b> · 14,8 × 21 cm. Preços <span class="chk">confirmar D</span>, prazos <span class="chk">confirmar B e E</span>, alérgenos <span class="chk">confirmar F</span>')
+].join('');
 }
 </script>
 </body>
