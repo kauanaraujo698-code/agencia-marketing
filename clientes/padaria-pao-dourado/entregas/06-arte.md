@@ -6,8 +6,9 @@
 > **Premissas e limites deste documento**
 > - A padaria **não tem manual de marca** (suposição do briefing). Não recebemos logotipo nem cores oficiais. A paleta abaixo é **de apoio**: se as cores atuais da fachada, embalagem ou logo forem diferentes, **as cores da marca têm prioridade** e esta paleta se ajusta a elas. Pendência: receber o logo em vetor (SVG, PDF ou AI) ou em PNG com fundo transparente.
 > - **Só fotos reais dos produtos**, feitas pela equipe no celular (seção 7). Os prompts de IA (seção 6) servem **apenas** para gerar referência de layout, mockup e fundo/textura. **Nunca** para criar ou simular bolo, torta, cliente ou loja.
-> - O `03-copy.md` ainda não foi entregue. Os textos nas artes abaixo são **provisórios** e saem da assinatura e da linha de apoio da estratégia. Quando o copy chegar, ele substitui estes textos.
-> - Preços, horário de corte (12 h), raio de entrega e "sem conservantes" só entram na arte **depois da confirmação do cliente** (estratégia, seção 9). Enquanto isso, as artes usam marcadores como `[R$ —]`.
+> - **Textos das artes alinhados ao `03-copy.md` na revisão (99-revisao.md).** Os textos provisórios da primeira versão foram trocados pela copy final. As marcas **[CONFIRMAR X]** seguem a tabela da seção 0 do `03-copy.md`.
+> - Preços, horário de corte (12 h), raio de entrega, "8 anos"/ano de fundação e "sem conservantes" só entram na arte **depois da confirmação do cliente** (estratégia, seção 9). Enquanto isso, as artes usam marcadores como `[R$ —]`.
+> - **Regra provisória de prazo (decisão pendente do cliente):** entrega no mesmo dia (pedido até 12 h, dentro do raio) só para **sabores do cardápio fixo, sem personalização**; bolos personalizados pedem **48 h** de antecedência.
 
 ---
 
@@ -96,13 +97,13 @@ Todas são gratuitas (Google Fonts). Se alguma não estiver no Canva da padaria,
 - Logo no canto inferior direito, com 48 px de margem.
 - Área segura: margem de 64 px nas laterais. Texto sobre a imagem limitado a **cerca de 20% da área** (a Meta não proíbe mais, mas anúncios com menos texto costumam ter entrega melhor; recomendação da agência, **estimativa**).
 
-| Variação | Etapa | Foto (da seção 7) | Hierarquia (1 → 4) | Texto na arte (provisório) |
+| Variação | Etapa | Foto (da seção 7) | Hierarquia (1 → 4) | Texto na arte (copy final, `03-copy.md`) |
 |---|---|---|---|---|
-| **F1 — Receita de Família** | Topo/Meio | Mãos da confeiteira finalizando um bolo, 45°, mesa de madeira | 1. Foto das mãos e do bolo · 2. Título · 3. Selo "Bolo de Família" · 4. Logo | Título: **"A receita da nossa família na festa da sua."** Manuscrito: *"desde 2018 no Batel"* (confirmar ano) |
-| **F2 — Corte e recheio** | Topo/Meio | Close do corte com a fatia saindo, recheio visível | 1. Fatia/recheio · 2. Nome do sabor · 3. Título · 4. Logo | Nome do sabor em Caveat (ex.: *"Prestígio da Vó"*, a confirmar) · Título: **"Bolo com gosto de casa."** |
-| **F3 — Serve X pessoas** | Meio | Bolo inteiro de cima (top-down) com pratinhos em volta | 1. Bolo · 2. Mini-tabela de 3 linhas no bilhete · 3. Botão · 4. Logo | **"Quantas pessoas na festa?"** · "15 pessoas · [R$ —]" / "25 pessoas · [R$ —]" / "40 pessoas · [R$ —]" · Botão: "Veja a tabela completa" |
-| **F4 — Pediu até meio-dia** | Fundo | Bolo embalado na caixa, na mão de alguém na porta da loja ou sobre a mesa | 1. Título · 2. Bolo na caixa · 3. Ícone de relógio + bairros · 4. Botão | Título: **"Pediu até meio-dia, chega hoje."** · Linha: "Entrega própria no Batel e bairros vizinhos" · Botão: "Peça pelo WhatsApp" — **só publicar após confirmar o horário de corte e o raio** |
-| **F5 — Na festa da sua família** | Fundo/Remarketing | Foto real de cliente cortando o bolo (com autorização por escrito) | 1. Foto da cliente · 2. Citação curta · 3. Estrelas · 4. Logo | Citação real, de até 12 palavras, entre aspas, com o primeiro nome e o bairro da cliente (ex.: "— Ana, Água Verde"). Nunca inventar depoimento |
+| **F1 — Receita de Família** (anúncios T1/T2) | Topo/Meio | Mãos da confeiteira finalizando um bolo, 45°, mesa de madeira | 1. Foto das mãos e do bolo · 2. Título · 3. Selo "Bolo de Família" · 4. Logo | Título: **"A receita da nossa família na festa da sua."** Manuscrito: *"há 8 anos no Batel"* **[CONFIRMAR C]** (sem confirmação: *"padaria aqui do bairro"*) |
+| **F2 — Corte e recheio** (anúncio T1) | Topo/Meio | Close do corte com a fatia saindo, recheio visível | 1. Fatia/recheio · 2. Nome do sabor · 3. Título · 4. Logo | Nome do sabor em Caveat (`[sabor]`, nome oficial a confirmar) · Título: **"Bolo de festa com gosto de casa"** |
+| **F3 — Preço claro** (anúncio M1) **[CONFIRMAR D]** | Meio | Bolo inteiro de cima (top-down) com pratinhos em volta | 1. Bolo · 2. Mini-tabela de 3 linhas no bilhete · 3. Botão · 4. Logo | Título: **"Preço claro, sem surpresa"** · "Serve [N] pessoas · [R$ —]" (3 linhas) · Botão: "Veja a tabela completa" |
+| **F4 — Pediu até meio-dia** (anúncio F1) **[CONFIRMAR B e E]** | Fundo | Bolo embalado na caixa, na mão de alguém na porta da loja ou sobre a mesa | 1. Título · 2. Bolo na caixa · 3. Ícone de relógio + bairros · 4. Botão | Título: **"Pediu até meio-dia, chega hoje"** · Linha: "Sabores do cardápio fixo · Batel e bairros vizinhos" · Botão: "Peça pelo WhatsApp" — **só publicar após confirmar o horário de corte, o raio e a regra mesmo dia x 48 h** |
+| **F5 — Na festa da sua família** (anúncio M2) **[CONFIRMAR G]** | Meio/Remarketing | Foto real de cliente cortando o bolo (com autorização por escrito) | 1. Foto da cliente · 2. Citação curta · 3. Estrelas · 4. Logo | Título: **"Aprovado pelas famílias do Batel"** · Citação real, de até 45 caracteres, entre aspas, com o primeiro nome e o bairro da cliente (ex.: "— Ana, Água Verde", com autorização). Nunca inventar depoimento |
 
 **Carrossel (opcional para o tráfego):** usar F1 como cartão 1, F3 como 2 e F4 como 3, no mesmo formato 1080 x 1350.
 
@@ -110,11 +111,11 @@ Todas são gratuitas (Google Fonts). Se alguma não estiver no Canva da padaria,
 
 **Área segura:** deixar **livres de texto os 250 px do topo e os 340 px da base** (barra de perfil e botão de ação nativo). Margem lateral de 64 px. Todo o conteúdo importante fica dentro do miolo de 1080 x 1330 px.
 
-| Variação | Etapa | Formato | Hierarquia | Texto na arte (provisório) |
+| Variação | Etapa | Formato | Hierarquia | Texto na arte (copy final, `03-copy.md`) |
 |---|---|---|---|---|
-| **S1 — Receita de Família (vídeo 6–15 s)** | Topo | Vídeo vertical: mãos espalhando cobertura → corte → fatia no prato | 1. Movimento do produto nos primeiros 2 s · 2. Legenda curta · 3. Selo · 4. Logo no último quadro | 0–2 s: nenhum texto (só imagem) · 3–8 s: "Receita da nossa família" · Final: **"A receita da nossa família na festa da sua."** + logo |
-| **S2 — Tabela (imagem estática)** | Meio | Foto do bolo na metade de cima; bilhete de receita na metade de baixo | 1. Pergunta · 2. Tabela · 3. Botão | **"Festa de quantas pessoas?"** · tabela de 3 linhas · "Toque e peça pelo WhatsApp" |
-| **S3 — Mesmo dia (vídeo 6–10 s)** | Fundo | Relógio da loja marcando 11h50 (real) → caixa sendo fechada → entrega na porta | 1. Título grande · 2. Cena da entrega · 3. Botão | **"Pediu até meio-dia, chega hoje."** · Botão: "Peça pelo WhatsApp" · **sujeito à confirmação do horário de corte** |
+| **S1 — Receita de Família (vídeo 6–15 s)** | Topo | Vídeo vertical: mãos espalhando cobertura → corte → fatia no prato | 1. Movimento do produto nos primeiros 2 s · 2. Legenda curta · 3. Selo · 4. Logo no último quadro | 0–2 s: nenhum texto (só imagem) · 3–8 s: "Receita de Família" · Final: **"A receita da nossa família na festa da sua."** + logo |
+| **S2 — Tabela (imagem estática)** **[CONFIRMAR D]** | Meio | Foto do bolo na metade de cima; bilhete de receita na metade de baixo | 1. Pergunta · 2. Tabela · 3. Botão | **"Serve quantos?"** · tabela de 3 linhas "Serve [N] pessoas · [R$ —]" · "Preço claro, sem surpresa" · Botão: "Peça pelo WhatsApp" |
+| **S3 — Mesmo dia (vídeo 6–10 s)** **[CONFIRMAR B e E]** | Fundo | Relógio da loja marcando 11h50 (real) → caixa sendo fechada → entrega na porta | 1. Título grande · 2. Cena da entrega · 3. Botão | **"Pediu até meio-dia, chega hoje"** · "Sabores do cardápio fixo · Batel e bairros vizinhos" · Botão: "Peça pelo WhatsApp" · **sujeito à confirmação do horário de corte e da regra mesmo dia x 48 h** |
 
 **Vídeo:** gravar com o celular na vertical, 1080 x 1920, 30 fps; legenda queimada na tela (muita gente assiste sem som); duração de 6 a 15 s; primeiro quadro já mostrando bolo.
 
@@ -130,7 +131,7 @@ O Instagram mostra a capa inteira no Reels e **cortada no perfil** (grade em 3:4
 | Série | Pilar | Faixa | Etiqueta (Caveat) | Exemplo de título (Fraunces) |
 |---|---|---|---|---|
 | **Receita de Família** | 1 | Creme `#F6EEDF`, texto Marrom | *receita de família* | "O bolo de nozes da Tia [nome]" |
-| **Festa sem complicação** | 2 | Marrom `#5A3A22`, texto Creme | *sem complicação* | "Como pedir em 3 mensagens" |
+| **Festa sem complicação** | 2 | Marrom `#5A3A22`, texto Creme | *sem complicação* | "Como pedir em 4 passos" |
 | **Na festa da sua família** | 3 | Sálvia `#8A9A7B`, texto Branco Toalha em negrito de 72 px ou mais | *na festa de vocês* | "O aniversário de 80 anos da Dona [nome]" |
 
 - Título com até 5 palavras, 80–96 px.
@@ -149,8 +150,8 @@ O Instagram mostra a capa inteira no Reels e **cortada no perfil** (grade em 3:4
 | **Tabela** | Fatia + "R$" pequeno | Tabela "serve X pessoas", tamanhos |
 | **Entrega** | Sacola/moto | Bairros atendidos, horário de corte, retirada |
 | **Clientes** | Coração ou estrela | Depoimentos e fotos de clientes (com autorização) |
-| **Tortas** *(opcional)* | Torta com folha (detalhe em Sálvia) | Tortas doces e salgadas |
-| **A Padaria** *(opcional)* | Casinha | Equipe, loja, 8 anos de história |
+| **Receitas** | Ficha de receita com folha (detalhe em Sálvia) | Episódios da série "Receita de Família" (destaque previsto no `04-social.md`) |
+| **A Padaria** *(opcional)* | Casinha | Equipe, loja, história no bairro ("8 anos" só após **[CONFIRMAR C]**) |
 
 Variação aceitável: fundo Dourado Mel com ícone Marrom, **desde que todos os destaques usem o mesmo fundo**.
 
@@ -165,8 +166,8 @@ Variação aceitável: fundo Dourado Mel com ícone Marrom, **desde que todos os
   2. Linha fina Dourado Mel.
   3. Logo pequeno embaixo.
 - **Verso (metade impressa, metade em branco):**
-  - Lado esquerdo (60%): 3 linhas pautadas bem claras (`#C8923A` a 40%) para a equipe escrever à mão o nome do aniversariante e uma frase curta. Ex.: *"Feliz aniversário, Pedro! Com carinho, equipe Pão Dourado."*
-  - Lado direito (40%): QR code para **avaliação no Google** (mínimo 2,5 x 2,5 cm) + texto em Nunito Sans: "Gostou? Conte para o bairro" e "Marque @paodourado na foto da festa".
+  - Lado esquerdo (60%): 4 linhas pautadas bem claras (`#C8923A` a 40%) para a equipe escrever à mão uma das variações 2 ou 3 do `03-copy.md` (seção 4). Ex.: *"[Nome do cliente], esse bolo saiu do nosso forno com muito carinho. Que ele vire uma boa lembrança da festa! [Nome], da Pão Dourado."* (A variação 1 repete a frase impressa na frente; não usar.)
+  - Lado direito (40%): QR code para **avaliação no Google** (mínimo 2,5 x 2,5 cm) + texto impresso em Nunito Sans (copy final): "Gostou? Conta pra gente!" · "Marque @paodourado nas fotos da festa e deixe sua avaliação no Google" · "Obrigada por deixar a gente fazer parte desse dia."
 - **Escrita à mão:** caneta de ponta fina de 0,5–0,8 mm, cor marrom ou preta. Uma pessoa responsável por turno, para a letra ser parecida. Escrever antes de fechar a caixa e prender o cartão por fora da tampa (não encostar no bolo).
 
 ### 5.6 Material de balcão com QR code
@@ -215,7 +216,7 @@ Mockup of an Instagram profile grid on a smartphone screen, showing nine 3:4 til
 
 **P-D (Capas de destaques)**
 ```
-Set of six Instagram highlight cover icons, each a perfect circle with a plain cream (#F6EEDF) background and a single thick rounded line icon in dark brown (#5A3A22): a cake with one candle, a cake slice, a delivery bag, a heart, a pie with a small sage green (#8A9A7B) leaf, a small house. Consistent 12px stroke weight, rounded line caps, simple friendly hand-drawn feel, centered, generous padding, flat vector style, no text, no gradients, no shadows.
+Set of six Instagram highlight cover icons, each a perfect circle with a plain cream (#F6EEDF) background and a single thick rounded line icon in dark brown (#5A3A22): a cake with one candle, a cake slice, a delivery bag, a heart, a recipe card with a small sage green (#8A9A7B) leaf, a small house. Consistent 12px stroke weight, rounded line caps, simple friendly hand-drawn feel, centered, generous padding, flat vector style, no text, no gradients, no shadows.
 ```
 *(Este é o único prompt cujo resultado pode ir direto para publicação, porque gera ícone e não produto. Mesmo assim, recomenda-se redesenhar os ícones no Canva com a biblioteca de ícones de linha, para garantir traço uniforme.)*
 
