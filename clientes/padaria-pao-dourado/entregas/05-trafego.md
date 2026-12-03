@@ -2,7 +2,7 @@
 **Cliente:** Padaria Pão Dourado (Batel, Curitiba). *JOB DE TESTE, cliente fictício*
 **Período:** 04/01 a 31/03/2027 | **Verba de mídia:** R$ 6.000 no trimestre, 100% Meta Ads (Instagram + Facebook)
 **Objetivo principal:** conversas iniciadas no WhatsApp que viram encomenda de bolo ou torta de festa
-**Base:** `briefing.md`, `01-pesquisa.md` e `02-estrategia.md` (seções 3, 6 e 7). Os textos e as peças virão de `03-copy.md` e `06-direcao-de-arte.md`, que ainda não foram entregues.
+**Base:** `briefing.md`, `01-pesquisa.md` e `02-estrategia.md` (seções 3, 6 e 7). Os textos e as peças vêm de `03-copy.md` e `06-arte.md`.
 
 > **Sobre os números:** todos os custos, taxas e metas deste documento são **metas estimadas** da agência. Não vêm de histórico da conta, que não temos. Eles serão recalibrados com os dados das duas primeiras semanas (S1–S2), como pede a estratégia.
 
@@ -46,7 +46,7 @@ Objetivo: converter quem já viu ou interagiu, quebrando objeções como preço,
 
 | Conjunto | Público | Exclusões | Anúncios (2–3 ativos) |
 |---|---|---|---|
-| **2A — Remarketing quente** | Público personalizado combinado: interagiu com o Instagram @paodourado ou com a Página do Facebook (90 dias), assistiu a 50% ou mais dos vídeos de C1 (60 dias), visitou o perfil (90 dias) | Quem iniciou conversa nos últimos 14 dias; clientes que fizeram pedido nos últimos 30 dias (lista atualizada a cada 15 dias) | (a) carrossel "Tabela: serve X pessoas = R$ Y"; (b) depoimento ou foto real de cliente na festa ("Na festa da sua família"); (c) vídeo "Como pedir em 3 passos pelo WhatsApp" |
+| **2A — Remarketing quente** | Público personalizado combinado: interagiu com o Instagram @paodourado ou com a Página do Facebook (90 dias), assistiu a 50% ou mais dos vídeos de C1 (60 dias), visitou o perfil (90 dias) | Quem iniciou conversa nos últimos 14 dias; clientes que fizeram pedido nos últimos 30 dias (lista atualizada a cada 15 dias) | (a) carrossel "Tabela: serve X pessoas = R$ Y"; (b) depoimento ou foto real de cliente na festa ("Na festa da sua família"); (c) vídeo "Como pedir em 4 passos pelo WhatsApp" |
 
 Um só conjunto: no raio, o público de remarketing será pequeno no começo (estimativa: de alguns milhares até ~15 mil pessoas no trimestre). Dividi-lo fragmentaria a verba.
 
@@ -158,7 +158,7 @@ Os testes são **manuais**: duas variações no mesmo conjunto (criativo/copy) o
 | T3 | S5–S8 | **Público (fundo)** | 3A Mulheres 28–55, Advantage+ desligado | 3B Aberto, Advantage+ ligado | Custo por conversa e custo por encomenda |
 | T4 | S6–S9 | **Público (topo)** | 1B Interesses | 1C Lookalike (se a semente tiver ≥ 100 contatos) | Custo por ThruPlay e tamanho do remarketing gerado |
 | T5 | S9–S12 | **Formato (fundo)** | Vídeo 9:16 | Carrossel de bolos com preço (4:5) | Custo por conversa e taxa conversa → pedido |
-| T6 | S5–S8 | **Copy (remarketing)** | Depoimento de cliente | "Como pedir em 3 passos" | Custo por conversa |
+| T6 | S5–S8 | **Copy (remarketing)** | Depoimento de cliente | "Como pedir em 4 passos" | Custo por conversa |
 
 **Critério de vencedor:** cada variação com pelo menos 15 conversas (fundo/meio) ou 1.000 ThruPlays (topo), e diferença de pelo menos 20% na métrica principal. Sem isso, o teste é considerado empate e decide-se pela taxa conversa → pedido ou por qualidade (comentários, perguntas).
 
@@ -223,7 +223,7 @@ A padaria não tem site (não citado no briefing). Os anúncios levam direto ao 
 - [ ] Revisão de compliance dos anúncios: sem alegação de saúde; "sem conservantes" só com confirmação do cliente; alérgenos informados; só fotos reais; Políticas de Publicidade do Meta.
 
 ### 7.2 Códigos de anúncio e etiquetas (principal)
-- [ ] **Mensagem pré-preenchida com código** em cada anúncio. Exemplo: "Olá! Quero encomendar um bolo para festa (ref. F3)". Tabela de códigos: `T` = topo, `R` = remarketing, `F` = fundo, `P` = Páscoa, mais um número por anúncio. A tabela fica na planilha.
+- [ ] **Mensagem pré-preenchida com código** em cada anúncio. Texto-base do `03-copy.md`: "Oi! Vi o anúncio e quero encomendar um bolo/torta. (ref. F3)". Tabela de códigos (mesma numeração do `03-copy.md`): `T` = topo, `M` = meio/remarketing, `F` = fundo, `P` = Páscoa, mais um número por anúncio. A tabela fica na planilha.
 - [ ] **Etiquetas no WhatsApp Business:** origem (`Anúncio`, `IG orgânico`, `Google`, `Indicação`, `Balcão`) + status (`Orçamento`, `Pedido fechado`, `Não fechou`).
 - [ ] **Planilha de origem** ativa a partir de 04/01/2027 (estratégia, seção 3), com as colunas: data da conversa, nome, origem, código do anúncio, data da festa, produto, valor, fechou (sim/não).
 - [ ] Atendente treinado para registrar o código e a etiqueta **em toda conversa**, inclusive quando o cliente apaga o texto pré-preenchido (nesse caso, perguntar "como nos conheceu?").
@@ -240,7 +240,7 @@ Anúncios de clique para o WhatsApp não carregam UTM. Os UTMs servem para os li
 - [ ] Stories com link: `utm_medium=stories&utm_content=[tema]`
 - [ ] Google Meu Negócio (botão de site): `utm_source=google&utm_medium=gmb&utm_campaign=bolo-de-familia-q1-2027`
 - [ ] Anúncios que, por exceção, levem a uma página: `utm_source=meta&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_content={{ad.name}}` (parâmetros dinâmicos do Meta).
-- [ ] Links diretos de WhatsApp (wa.me) fora dos anúncios também levam texto pré-preenchido com origem, por exemplo "Vim pelo Google" no GMB e "Vim pela bio" no Instagram.
+- [ ] Links diretos de WhatsApp (wa.me) fora dos anúncios também levam texto pré-preenchido com origem, por exemplo "Vim pelo Google" no GMB e "Oi! Vim pelo Instagram e quero encomendar." na bio (texto do `03-copy.md`).
 
 ### 7.5 GA4 (condicional a existir site/página)
 - [ ] Propriedade do GA4 criada, com fluxo de dados da página.
@@ -252,6 +252,6 @@ Anúncios de clique para o WhatsApp não carregam UTM. Os UTMs servem para os li
 ---
 
 ## 8. Dependências e pendências
-1. **Do cliente:** margem de contribuição do bolo (para o ROAS de equilíbrio); endereço exato e bairros cobertos (para o raio); lista de clientes com consentimento (para lookalike e exclusões); confirmação de "sem conservantes", do horário de corte das 12 h e da taxa de entrega antes de esses temas entrarem nos anúncios.
-2. **Da equipe:** textos de anúncio e mensagens pré-preenchidas (`03-copy.md`); peças 9:16, 4:5 e 1:1 (`06-direcao-de-arte.md`); no mínimo 6 vídeos prontos até 18/12 e 2 novos por quinzena durante a campanha.
+1. **Do cliente:** margem de contribuição do bolo (para o ROAS de equilíbrio); endereço exato e bairros cobertos (para o raio); lista de clientes com consentimento (para lookalike e exclusões); confirmação de "sem conservantes", do horário de corte das 12 h, da taxa de entrega e da regra "mesmo dia só para sabores do cardápio fixo / 48 h para personalizados" antes de esses temas entrarem nos anúncios (o criativo "Pediu até meio-dia, chega hoje" de 3A e o teste T2 dependem disso; preços no carrossel de 3A/3C dependem da tabela confirmada).
+2. **Da equipe:** textos de anúncio e mensagens pré-preenchidas (`03-copy.md`); peças 9:16, 4:5 e 1:1 (`06-arte.md`); no mínimo 6 vídeos prontos até 18/12 e 2 novos por quinzena durante a campanha.
 3. **Do atendimento:** responsável fixo pelo WhatsApp, com resposta em até 15 min no horário comercial. Sem isso, a taxa de 25% e o CPA estimado não se sustentam.

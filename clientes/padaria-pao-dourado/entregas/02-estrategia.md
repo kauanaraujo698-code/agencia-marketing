@@ -15,7 +15,7 @@
 **Proposta de valor:**
 - **Sabor:** receitas de família, com gosto de bolo feito em casa e menos "gourmet doce demais".
 - **Confiança:** 8 anos no bairro, loja física, gente que o cliente conhece.
-- **Praticidade:** tabela "serve X pessoas = R$ Y", pedido pelo WhatsApp com roteiro simples e entrega no mesmo dia para pedidos feitos até 12 h dentro do raio.
+- **Praticidade:** tabela "serve X pessoas = R$ Y", pedido pelo WhatsApp com roteiro simples e entrega no mesmo dia para pedidos feitos até 12 h dentro do raio (proposta: só sabores do cardápio fixo; personalizados com 48 h de antecedência; ver seção 9, item 2).
 
 > **Condições de uso (compliance):** usar "sem conservantes" só depois que o cliente confirmar que vale para todos os produtos anunciados. Informar alérgenos. Não fazer nenhuma alegação de saúde ("saudável", "faz bem"). Usar só fotos reais dos produtos.
 
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | **1. Receita de família** | Sabor caseiro, tradição e ingredientes de verdade | Bastidores do forno, "a receita da vó", vídeos de corte e recheio, sabores clássicos, tortas salgadas | Dona Lúcia (avó anfitriã) |
 | **2. Festa sem complicação** | Preço claro, pedido fácil, entrega no mesmo dia | Tabela "serve X pessoas", roteiro de pedido no WhatsApp, "pediu até 12 h, chega hoje", mapa do raio de entrega | Carolina (mãe) e Rafael (última hora) |
-| **3. A vizinha de confiança** | 8 anos no Batel, loja física, clientes reais | Depoimentos e fotos de clientes (com autorização), avaliações do Google, equipe na loja, "desde 2018 no bairro" (confirmar ano) | Todas |
+| **3. A vizinha de confiança** | 8 anos no Batel, loja física, clientes reais | Depoimentos e fotos de clientes (com autorização), avaliações do Google, equipe na loja, "desde [ano] no bairro" (confirmar ano) | Todas |
 
 ---
 
@@ -130,9 +130,9 @@ A verba é concentrada em fevereiro e março, porque janeiro tem demanda menor (
 | Agente | Entrega | Escopo |
 |---|---|---|
 | **copywriter** | `03-copy.md` | Variações da assinatura; legendas dos 3 pilares; roteiros de Reels da série "Receita de Família" (5–6); textos de anúncio por etapa do funil (3 variações cada); **mensagens-modelo de WhatsApp** (saudação, roteiro de pedido, orçamento, confirmação, pós-venda com pedido de avaliação); texto do cartão manuscrito e do display de balcão; copy das datas (Carnaval, Dia da Mulher, Páscoa, 29/3). Seguir o tom acolhedor e as regras de compliance da seção 1 |
-| **social-media** | `04-calendario-editorial.md` | Calendário jan–mar com 4 posts/semana (2 Reels, 1 carrossel, 1 foto) + Stories diários; distribuição pelos pilares (40% Receita de Família / 35% Festa sem Complicação / 25% Vizinha de Confiança); destaques fixos; rotina de repost de UGC; posts semanais no GMB (se o SEO não for acionado); hashtags locais |
-| **trafego-pago** | `05-trafego-pago.md` | Estrutura no Meta Ads (topo: vídeo/ThruPlay; meio: remarketing de engajadores e visitantes; fundo: mensagens no WhatsApp); públicos e raio geográfico; divisão da seção 7 por conjunto; regra de pausa no Carnaval; metas de custo por conversa; UTM e etiquetas de origem; rotina de otimização semanal |
-| **diretor-de-arte** | `06-direcao-de-arte.md` | Conceito visual "Bolo de Família" sobre a identidade atual; paleta de apoio; **guia de fotografia com celular** (luz, ângulos, cenários, checklist); templates de Reels, carrossel e anúncio (1:1, 4:5, 9:16); briefs de PDV (display, QR code, cartão manuscrito). Prompts de imagem só para layouts e mockups, **nunca para simular produto** |
+| **social-media** | `04-social.md` | Calendário jan–mar com 4 posts/semana (2 Reels, 1 carrossel, 1 foto) + Stories diários; distribuição pelos pilares (40% Receita de Família / 35% Festa sem Complicação / 25% Vizinha de Confiança); destaques fixos; rotina de repost de UGC; posts semanais no GMB (se o SEO não for acionado); hashtags locais |
+| **trafego-pago** | `05-trafego.md` | Estrutura no Meta Ads (topo: vídeo/ThruPlay; meio: remarketing de engajadores e visitantes; fundo: mensagens no WhatsApp); públicos e raio geográfico; divisão da seção 7 por conjunto; regra de pausa no Carnaval; metas de custo por conversa; UTM e etiquetas de origem; rotina de otimização semanal |
+| **diretor-de-arte** | `06-arte.md` | Conceito visual "Bolo de Família" sobre a identidade atual; paleta de apoio; **guia de fotografia com celular** (luz, ângulos, cenários, checklist); templates de Reels, carrossel e anúncio (1:1, 4:5, 9:16); briefs de PDV (display, QR code, cartão manuscrito). Prompts de imagem só para layouts e mockups, **nunca para simular produto** |
 | **seo** (opcional, leve) | `07-seo-gmb.md` | Só se o Diretor acionar: checklist do Google Meu Negócio (categorias, produtos com a tabela, fotos, atributos, horário), 5–8 termos locais ("bolo de aniversário Batel", "torta salgada encomenda Curitiba"), modelo de resposta a avaliações. Sem blog |
 | **revisor** | `99-revisao.md` | Coerência com este documento, tom de voz e compliance (sem conservantes, alérgenos, Meta, CONAR) |
 
@@ -142,7 +142,7 @@ A verba é concentrada em fevereiro e março, porque janeiro tem demanda menor (
 
 ## 9. Riscos e premissas a validar com o cliente
 1. "Sem conservantes" vale para todo o cardápio? Sem essa confirmação, o pilar 1 passa a usar "receitas de família, ingredientes simples".
-2. Entrega no mesmo dia: o horário de corte de 12 h, o raio e a taxa precisam estar confirmados antes de virar promessa em anúncio.
+2. Entrega no mesmo dia: o horário de corte de 12 h, o raio e a taxa precisam estar confirmados antes de virar promessa em anúncio. **Conflito com a antecedência mínima de 48 h do briefing** (decisão pendente do cliente). Regra proposta e adotada em todas as peças: mesmo dia só para **sabores do cardápio fixo, sem personalização**; 48 h para bolos personalizados.
 3. Capacidade de ~100 encomendas/mês e resposta no WhatsApp em até 15 min: definir um responsável fixo pelo atendimento.
 4. Tabela de preços por tamanho: é necessária para o pilar 2.
-5. Ano de fundação, para a mensagem "8 anos no Batel".
+5. Ano de fundação, para a mensagem "8 anos no Batel". Atenção: se a padaria tem 8 anos em dez/2026 (ex.: fundada em 2018), ao longo de 2027 ela pode completar 9; confirmar mês e ano de abertura antes de usar o número.

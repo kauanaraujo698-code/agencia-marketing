@@ -5,7 +5,7 @@
 
 **Tom:** acolhedor, caseiro e afetivo, como uma vizinha querida falando. Sem linguagem corporativa, sem gíria em excesso e sem pressão de preço.
 
-**Fora deste documento:** calendário de posts e legendas por data (ficam com o social-media, em `04-calendario-editorial.md`).
+**Fora deste documento:** calendário de posts e legendas por data (ficam com o social-media, em `04-social.md`).
 
 ---
 
@@ -96,12 +96,12 @@ Objetivo: tirar as dúvidas de preço, tamanho e prazo e gerar desejo. Criativos
 5. Aprovado pelas famílias do Batel (32)
 
 ### 1.3 FUNDO (conversão | anúncio de clique para o WhatsApp)
-Objetivo: abrir uma conversa no WhatsApp. **Mensagem pré-preenchida sugerida (vale para os três anúncios):** "Oi! Vi o anúncio e quero encomendar um bolo/torta." (assim a origem fica registrada como *anúncio*).
+Objetivo: abrir uma conversa no WhatsApp. **Mensagem pré-preenchida (base para todos os anúncios de WhatsApp):** "Oi! Vi o anúncio e quero encomendar um bolo/torta. (ref. [código])", com o código do anúncio (T1, M1, F1 etc.) conforme o `05-trafego.md`, seção 7.2. Assim a origem fica registrada como *anúncio* e por peça.
 
 **F1: Pediu até meio-dia, chega hoje** **[CONFIRMAR B e E]**
 - **Texto principal (~112):** Esqueceu do bolo? Calma. Pediu até meio-dia, chega hoje em casa, no Batel e bairros vizinhos. Chama no WhatsApp.
 - **Título (30):** Pediu até meio-dia, chega hoje
-- **Descrição:** Batel e bairros vizinhos
+- **Descrição:** Sabores do cardápio fixo
 - **CTA (botão):** Enviar mensagem
 - **Gatilho:** urgência real e conveniência (prazo do dia, não escassez inventada). Fala com a persona Rafael, que deixa para a última hora.
 
@@ -141,7 +141,7 @@ Objetivo: abrir uma conversa no WhatsApp. **Mensagem pré-preenchida sugerida (v
 > 2. Para quantas pessoas?
 > 3. Qual sabor você imagina?
 > 4. Retira na loja ou prefere que a gente entregue?
-> Já já alguém da nossa família responde você.
+> Já já alguém da nossa família te responde.
 
 **Variações de abertura (para teste):**
 1. "Oi! Que bom ter você aqui na Pão Dourado."
@@ -203,14 +203,14 @@ Objetivo: abrir uma conversa no WhatsApp. **Mensagem pré-preenchida sugerida (v
 
 ## 4. Cartão escrito à mão (vai em toda encomenda)
 
-**Limite prático:** até ~220 caracteres, para caber escrito à mão num cartão de 9 x 5 cm. A parte fixa (avaliação e @) pode vir impressa no verso.
+**Limite prático:** até ~220 caracteres escritos à mão. Formato final definido no `06-arte.md` (seção 5.5): cartão de 10 x 7 cm, com a assinatura ("Feito com a receita da nossa família para a festa da sua.") **impressa na frente** e, no verso, a área manuscrita (60%) ao lado do texto impresso com QR (40%).
 
-**Frente: manuscrito, 3 variações**
+**Texto manuscrito, 3 variações** (no layout final, usar a 2 ou a 3, porque a 1 repete a frase impressa na frente)
 1. "Feito com a receita da nossa família para a festa da sua. Que seja um dia lindo! Com carinho, [nome] e a família Pão Dourado."
 2. "[Nome do cliente], esse bolo saiu do nosso forno com muito carinho. Que ele vire uma boa lembrança da festa! [Nome], da Pão Dourado."
 3. "Para a festa da [aniversariante]: uma receita que passa de geração em geração na nossa família. Parabéns e muitas felicidades!"
 
-**Verso impresso:**
+**Texto impresso do verso (ao lado do QR):**
 > Gostou? Conta pra gente!
 > Marque **@paodourado** nas fotos da festa
 > e deixe sua avaliação no Google: [QR code]

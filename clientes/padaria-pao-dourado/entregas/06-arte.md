@@ -23,7 +23,7 @@
 |---|---|---|
 | Confeitarias premium (Délices, Caramella, Cheia de Graça) | Estúdio, fundo liso, bolo perfeito e distante, estética de evento | Mesa de madeira, luz de janela, mãos, imperfeição bonita |
 | Rede (Sodiê) | Cor saturada, selo de promoção, texto grande de preço | Cores quentes e suaves, preço apresentado como informação útil ("serve X pessoas"), sem estética de oferta |
-| Confeiteiras caseiras do Instagram | Fotos sem padrão, fundos variados | Mesma luz, mesma mesa e mesmo enquadramento em todas as fotos, o que transmite consistência de padaria com 8 anos |
+| Confeiteiras caseiras do Instagram | Fotos sem padrão, fundos variados | Mesma luz, mesma mesa e mesmo enquadramento em todas as fotos, o que transmite consistência de padaria estabelecida |
 
 **Referências de estilo** (para buscar no Pinterest/Instagram e montar o moodboard; não usar como imagem na campanha):
 - Fotografia de comida *"natural light home baking"*, *"rustic table food photography"*, *"Sunday lunch table"*.
@@ -175,21 +175,22 @@ Variação aceitável: fundo Dourado Mel com ícone Marrom, **desde que todos os
 **Peça principal: display de balcão A5 vertical (14,8 x 21 cm)**, em suporte acrílico em L ou cavalete de madeira, ao lado do caixa e da vitrine de bolos. Arquivo: 1748 x 2480 px a 300 dpi + 3 mm de sangria.
 
 **Hierarquia (de cima para baixo):**
-1. **Título** (Fraunces, Marrom): **"Bolo de família para a sua festa"**.
+1. **Título** (Fraunces, Marrom), escolher 1 das opções do `03-copy.md` (seção 5): **"Tem festa chegando?"** (recomendado) · "O bolo da sua festa começa aqui" · "A receita da nossa família na festa da sua" · "Encomende seu bolo de festa".
+   **Subtítulo** (Nunito Sans): "Bolos e tortas, doces e salgadas, sob encomenda, com as receitas da nossa família."
 2. **Foto real** de um bolo inteiro (faixa de ~35% da altura).
-3. **Tabela "serve X pessoas"** sobre fundo Branco Toalha: 3 a 5 linhas, colunas "Pessoas · Tamanho · A partir de". Valores: `[R$ —]` até o cliente confirmar.
-4. **Bloco QR code** (cerca de 4 x 4 cm, com no mínimo 4 mm de margem branca em volta), com texto ao lado: **"Aponte a câmera e peça pelo WhatsApp"** + ícone de WhatsApp.
-5. **Linha de serviço**: ícone de relógio + "Pedido até 12 h, entrega hoje nos bairros vizinhos" (**somente após confirmação**) e "Antecedência mínima: 48 h para bolos personalizados" (suposição, confirmar).
-6. **Rodapé** (Nunito Sans 9 pt, Grafite): "Contém glúten, lactose e ovos. Pode conter castanhas. Consulte nossa equipe." (texto a validar com a lista real de alérgenos) + logo + @paodourado.
+3. **Bloco "Serve quantos?"** **[CONFIRMAR D]** sobre fundo Branco Toalha: 4 linhas ([P], [M], [G], Torta salgada), colunas "Tamanho · Serve · Preço". Valores: `[R$ —]` até o cliente confirmar.
+4. **Bloco QR code** (cerca de 4 x 4 cm, com no mínimo 4 mm de margem branca em volta), com texto ao lado: **"Aponte a câmera e encomende pelo WhatsApp"** + "(ou peça aqui mesmo, no balcão, que a gente anota)" + ícone de WhatsApp.
+5. **Bloco de praticidade**: ícone de relógio + "Pediu até meio-dia, chega hoje (sabores do cardápio fixo)" **[CONFIRMAR B e E]**; "Bolos personalizados: [48 h] de antecedência" **[CONFIRMAR E]**; "Entrega no Batel e bairros vizinhos ou retirada aqui na loja".
+6. **Rodapé** (Nunito Sans 9 pt, Grafite): "Informações sobre alérgenos com a nossa equipe. Nossos bolos contêm [glúten, lactose, ovos]." **[CONFIRMAR F]** + logo + @paodourado. Não imprimir lista de alérgenos sem a lista real da cozinha.
 
 **Regras do QR code (importantes para medir a origem):**
-- O QR leva ao link `https://wa.me/55DDDNUMERO?text=Oi!%20Vi%20o%20display%20no%20balc%C3%A3o%20e%20quero%20encomendar%20um%20bolo` (número a confirmar). A mensagem pré-preenchida identifica a origem **"balcão"** na planilha (estratégia, seção 3).
+- O QR leva ao link `https://wa.me/55DDDNUMERO?text=Oi!%20Vi%20o%20cartaz%20na%20loja%20e%20quero%20encomendar.` (número a confirmar; mensagem igual à do `03-copy.md`). A mensagem pré-preenchida identifica a origem **"Balcão"** na planilha (estratégia, seção 3).
 - Gerar em gerador gratuito **sem redirecionamento pago** (QR estático), em preto ou Marrom Casca sobre branco. Não usar dourado nem terracota no QR.
 - **Testar com 3 celulares diferentes (Android e iPhone) depois de impresso**, a 30–40 cm de distância.
 
 **Peças de apoio opcionais (mesmo layout, reaproveitando o arquivo):**
 - **Adesivo de caixa/vitrine** 10 x 10 cm: só o QR + "Encomende seu bolo pelo WhatsApp".
-- **Plaquinha de degustação** (A6, 10,5 x 14,8 cm) para os sábados: "Prove a fatia de hoje. Esse é o sabor do seu próximo aniversário." (sugestão da estratégia; validar custo).
+- **Plaquinha de degustação** (A6, 10,5 x 14,8 cm) para os sábados: "Sábado tem fatia para provar. Experimente antes de escolher o bolo da sua festa." (texto do `03-copy.md`; sugestão da estratégia; validar custo).
 
 ---
 
@@ -271,7 +272,7 @@ Seamless subtle texture of warm cream paper (#F6EEDF) with very fine natural gra
 | **Close/detalhe** | Bem perto, 2x, foco no recheio, cobertura ou migalha | F2, Reels, stories |
 
 ### 7.5 Cenas obrigatórias da sessão de preparação (S-4 a S0)
-Fazer até 20/12/2026 para alimentar os modelos (estratégia, fase 0):
+Fazer até 18/12/2026 para alimentar os modelos (estratégia, fase 0; o `05-trafego.md` pede 6 vídeos prontos até 18/12):
 - [ ] Cada sabor do cardápio de encomendas: inteiro (45° e top-down) + fatia no prato (0°).
 - [ ] Cada torta salgada: inteira (top-down) + fatia com garfo.
 - [ ] **Mãos em cena:** espalhando cobertura, colocando vela, cortando a primeira fatia, segurando o prato.
@@ -338,8 +339,8 @@ Fazer até 20/12/2026 para alimentar os modelos (estratégia, fase 0):
 2. Número do WhatsApp Business para o QR code e para o botão dos anúncios.
 3. Link de avaliação do Google Meu Negócio (para o QR do cartão).
 4. Tabela de tamanhos e preços ("serve X pessoas") e nomes oficiais dos sabores.
-5. Confirmação: horário de corte de 12 h, bairros do raio, antecedência mínima e "sem conservantes".
+5. Confirmação: horário de corte de 12 h, bairros do raio, antecedência mínima, regra "mesmo dia só para o cardápio fixo / 48 h para personalizados" e "sem conservantes".
 6. Lista de alérgenos por produto.
-7. Ano de fundação (para "desde 20XX no Batel").
+7. Ano de fundação (para "há 8 anos no Batel").
 8. Quem da equipe fica responsável pelas fotos e pela escrita dos cartões.
 9. Orçamento de impressão: cartão 10 x 7 cm (sugestão: lote inicial de 300 unidades, cerca de 3 meses a 80 encomendas/mês + margem; **estimativa**) e display A5 com suporte acrílico.
