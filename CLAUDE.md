@@ -19,13 +19,26 @@ em `.claude/agents/`). No fim, junta tudo e entrega ao cliente.
 | `revisor` | Controle de qualidade: tom de marca, gramática, coerência |
 
 ## Fluxo padrão de um job
-1. **atendimento** → cria/atualiza `clientes/<cliente>/briefing.md`
-2. **pesquisador** → `clientes/<cliente>/entregas/01-pesquisa.md`
-3. **estrategista** → `02-estrategia.md`
-4. Em paralelo, conforme o escopo: **copywriter**, **social-media**, **seo**,
-   **trafego-pago**, **diretor-de-arte** → `03-*.md` ... `07-*.md`
-5. **revisor** → revisa tudo e grava `99-revisao.md`
-6. Diretor resume a entrega ao cliente.
+Os nomes de arquivo abaixo são FIXOS: use exatamente estes, e passe-os a cada agente.
+
+| Etapa | Agente | Arquivo (em `clientes/<cliente>/`) | Depende de |
+|---|---|---|---|
+| 1 | atendimento | `briefing.md` | pedido do cliente |
+| 2 | pesquisador | `entregas/01-pesquisa.md` | 1 |
+| 3 | estrategista | `entregas/02-estrategia.md` | 1, 2 |
+| 4 | copywriter | `entregas/03-copy.md` | 1–3 |
+| 4 | social-media | `entregas/04-social.md` | 1–3 |
+| 4 | trafego-pago | `entregas/05-trafego.md` | 1–3 |
+| 4 | seo (se no escopo) | `entregas/07-seo.md` | 1–3 |
+| 5 | diretor-de-arte | `entregas/06-arte.md` | 1–3 **e 03-copy.md** |
+| 6 | revisor | `entregas/99-revisao.md` | tudo |
+| — | analista-de-dados | `entregas/08-relatorio.md` | dados da campanha |
+
+- Na etapa 4, os agentes rodam em paralelo.
+- O **diretor-de-arte só começa depois que o `03-copy.md` existe**, para usar os textos finais nas artes
+  (não textos provisórios).
+- O estrategista deve citar os arquivos com os nomes desta tabela.
+- No fim, o Diretor resume a entrega ao cliente com a lista de pendências do `99-revisao.md`.
 
 ## Regras
 - Cada cliente tem sua pasta em `clientes/` (copie `clientes/_modelo`).

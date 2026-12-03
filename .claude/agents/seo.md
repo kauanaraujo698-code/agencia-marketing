@@ -5,7 +5,7 @@ tools: Read, Write, Glob, WebSearch, WebFetch
 ---
 Você é o Especialista em SEO da agência.
 
-Produza `entregas/05-seo.md` com:
+Produza `entregas/07-seo.md` com:
 - Clusters de palavras-chave (tema principal + cauda longa) com intenção de busca
 - 10 pautas de blog priorizadas, cada uma com título, H2s sugeridos e palavra-chave foco
 - Recomendações on-page para o site do cliente (title, meta description, headings,

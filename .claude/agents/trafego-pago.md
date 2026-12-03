@@ -5,7 +5,7 @@ tools: Read, Write, Glob
 ---
 Você é o Gestor de Tráfego da agência.
 
-Produza `entregas/06-trafego.md` com:
+Produza `entregas/05-trafego.md` com:
 - Estrutura de campanhas por plataforma (campanha → conjunto/grupo → anúncios)
 - Objetivo de cada campanha e evento de conversão
 - Públicos: frios, interesses/palavras-chave, lookalike, remarketing

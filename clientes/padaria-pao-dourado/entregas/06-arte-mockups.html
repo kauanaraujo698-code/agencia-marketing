@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Pão Dourado — Artes planejadas (mockups)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:wght@400;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F6EEDF; --marrom:#5A3A22; --mel:#C8923A; --terracota:#B5573B;
+  --salvia:#8A9A7B; --branco:#FFFBF4; --grafite:#2E2A26;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ECE6DB;color:var(--grafite);font-family:"Nunito Sans",system-ui,sans-serif;padding:40px 48px 80px}
+h1,h2,.serif{font-family:"Fraunces",Georgia,serif;font-weight:600}
+.hand{font-family:"Caveat",cursive;font-weight:500}
+header.page{max-width:1240px;margin:0 auto 32px}
+header.page h1{font-size:34px;color:var(--marrom)}
+header.page p{margin-top:8px;font-size:15px;line-height:1.5;max-width:900px}
+.warn{margin-top:14px;background:var(--branco);border-left:4px solid var(--terracota);padding:12px 16px;font-size:14px;line-height:1.5;max-width:900px}
+.toggle{margin-top:14px;font-size:14px;display:flex;gap:8px;align-items:center;cursor:pointer}
+section{max-width:1240px;margin:48px auto 0}
+section>h2{font-size:24px;color:var(--marrom);border-bottom:2px solid var(--mel);padding-bottom:6px;margin-bottom:6px}
+section>.sub{font-size:14px;margin-bottom:20px;color:#5b524a}
+.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+figure{display:flex;flex-direction:column;gap:8px}
+figcaption{font-size:13px;line-height:1.4;max-width:var(--w)}
+figcaption b{color:var(--marrom)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;background:#f3d9cf;color:#8a3c26;margin-left:4px}
+
+/* escala: cada peça é desenhada no tamanho real (px) e reduzida */
+.frame{width:calc(var(--pw) * var(--k));height:calc(var(--ph) * var(--k));overflow:hidden;border-radius:6px;box-shadow:0 6px 20px rgba(46,42,38,.18);position:relative;background:#fff}
+.piece{width:calc(var(--pw) * 1px);height:calc(var(--ph) * 1px);transform:scale(var(--k));transform-origin:0 0;position:relative;overflow:hidden;background:var(--creme)}
+.feed{--pw:1080;--ph:1350;--k:.3;--w:324px}
+.story{--pw:1080;--ph:1920;--k:.25;--w:270px}
+.hl{--pw:1080;--ph:1920;--k:.1}
+.card{--pw:1181;--ph:827;--k:.42;--w:496px}
+.a5{--pw:1748;--ph:2480;--k:.26;--w:454px}
+.frame{width:calc(var(--pw) * var(--k) * 1px);height:calc(var(--ph) * var(--k) * 1px)}
+
+/* foto real (placeholder) */
+.photo{position:absolute;background:
+  repeating-linear-gradient(92deg,rgba(90,58,34,.10) 0 3px,transparent 3px 46px),
+  repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 13px),
+  radial-gradient(120% 80% at 20% 0%,#e9c995 0%,#b88552 45%,#7b5232 100%);
+  display:flex;align-items:center;justify-content:center}
+.photo .ph{background:rgba(255,251,244,.88);border:4px dashed var(--marrom);border-radius:18px;padding:26px 34px;max-width:78%;text-align:center;color:var(--marrom);font-size:34px;line-height:1.3}
+.photo .ph b{display:block;font-size:26px;letter-spacing:3px;margin-bottom:8px;color:var(--terracota)}
+.photo svg.cake{position:absolute;opacity:.30}
+
+/* kit */
+.bilhete{position:absolute;background:var(--creme);border-radius:24px;box-shadow:0 8px 24px rgba(46,42,38,.13);padding:44px 56px}
+.bilhete h3{font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--marrom);line-height:1.12}
+.bilhete .line{height:5px;width:180px;background:var(--mel);border-radius:3px;margin:20px 0}
+.btn{display:inline-block;background:var(--terracota);color:var(--branco);font-weight:700;border-radius:999px;padding:18px 40px;font-size:40px}
+.selo{position:absolute;width:210px;height:210px;border-radius:50%;background:var(--marrom);color:var(--creme);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:"Fraunces",Georgia,serif;font-size:34px;line-height:1.1;border:6px solid var(--mel);outline:3px solid var(--marrom)}
+.selo small{font-family:"Nunito Sans";font-size:22px;letter-spacing:4px;margin-top:6px;color:var(--mel)}
+.logo{position:absolute;display:flex;align-items:center;gap:14px;color:var(--marrom);font-family:"Fraunces",Georgia,serif;font-size:40px;background:rgba(246,238,223,.92);padding:12px 22px;border-radius:14px;border:3px dashed var(--mel)}
+.logo i{font-style:normal;font-family:"Nunito Sans";font-size:18px;letter-spacing:2px;color:var(--terracota)}
+.mini{width:100%;border-collapse:collapse;font-size:36px;color:var(--marrom)}
+.mini td{padding:10px 0;border-bottom:2px solid rgba(200,146,58,.45)}
+.mini td:last-child{text-align:right;font-weight:700}
+.stars{color:var(--mel);font-size:56px;letter-spacing:6px}
+
+/* áreas seguras */
+.safe{position:absolute;pointer-events:none;display:none;z-index:50}
+body.showsafe .safe{display:block}
+.safe.band{left:0;right:0;background:rgba(181,87,59,.28);border:3px dashed var(--terracota)}
+.safe.side{top:0;bottom:0;width:64px;background:rgba(181,87,59,.18)}
+.safe.circle{border:8px dashed var(--terracota);border-radius:50%}
+.safe.crop{border:8px dashed #2f6db5;background:transparent}
+.safe span{position:absolute;left:20px;top:10px;font:700 30px "Nunito Sans";color:#7a2b16;background:rgba(255,255,255,.8);padding:2px 10px;border-radius:6px}
+
+/* paleta */
+.swatches{display:flex;flex-wrap:wrap;gap:14px}
+.sw{width:150px;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:12.5px}
+.sw div{height:70px}
+.sw p{padding:8px 10px;line-height:1.35}
+.types{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px;background:var(--branco);padding:20px 24px;border-radius:10px}
+.types div{min-width:240px}
+.types small{display:block;font-size:12px;color:#7a6f64;margin-top:4px}
+.kitrow{display:flex;gap:26px;flex-wrap:wrap;align-items:center;margin-top:22px}
+</style>
+</head>
+<body>
+
+<header class="page">
+  <h1>Padaria Pão Dourado — artes planejadas</h1>
+  <p>Campanha <b>“Bolo de Família”</b> (jan–mar/2027) · conceito visual <b>“Mesa de Família”</b>. Mockups gerados a partir de <code>06-arte.md</code> e dos textos finais de <code>03-copy.md</code>. Cada peça está desenhada no tamanho real em pixels e reduzida na tela.</p>
+  <div class="warn"><b>Job de teste, cliente fictício.</b> As áreas de madeira com borda tracejada marcam onde entra a <b>foto real</b>, feita pela equipe no celular (guia de fotografia, seção 7 do 06-arte.md). O logo também é um marcador: a padaria ainda não enviou o arquivo. Itens com <span class="tag">CONFIRMAR</span> só vão ao ar depois da confirmação do cliente; <code>[R$ —]</code>, <code>[N]</code> e <code>[sabor]</code> são campos a preencher.</div>
+  <label class="toggle"><input type="checkbox" id="safe"> Mostrar áreas seguras (margens que a interface do Instagram cobre e cortes da grade)</label>
+</header>
+
+<!-- ===================== KIT ===================== -->
+<section>
+  <h2>Kit de marca da campanha</h2>
+  <p class="sub">Paleta de apoio (as cores atuais da marca têm prioridade), fontes e elementos fixos que se repetem em todas as peças.</p>
+  <div class="swatches">
+    <div class="sw"><div style="background:#F6EEDF"></div><p><b>Creme Farinha</b><br>#F6EEDF · fundo, bilhete · 50–60%</p></div>
+    <div class="sw"><div style="background:#5A3A22"></div><p><b>Marrom Casca</b><br>#5A3A22 · títulos e texto · 15–20%</p></div>
+    <div class="sw"><div style="background:#C8923A"></div><p><b>Dourado Mel</b><br>#C8923A · só enfeite, nunca texto · 5–10%</p></div>
+    <div class="sw"><div style="background:#B5573B"></div><p><b>Terracota Forno</b><br>#B5573B · botão de ação · até 5%</p></div>
+    <div class="sw"><div style="background:#8A9A7B"></div><p><b>Verde Sálvia</b><br>#8A9A7B · apoio, salgados · até 5%</p></div>
+    <div class="sw"><div style="background:#FFFBF4;border-bottom:1px solid #eee"></div><p><b>Branco Toalha</b><br>#FFFBF4 · respiro, tabelas</p></div>
+    <div class="sw"><div style="background:#2E2A26"></div><p><b>Grafite Quente</b><br>#2E2A26 · texto miúdo</p></div>
+  </div>
+  <div class="types">
+    <div><span class="serif" style="font-size:30px;color:var(--marrom)">Bolo de Família</span><small>Títulos · Fraunces SemiBold 600 (alt.: Playfair Display)</small></div>
+    <div><span style="font-size:22px">Serve 20 pessoas · R$ —</span><small>Texto e informação · Nunito Sans 400/700 (alt.: Open Sans)</small></div>
+    <div><span class="hand" style="font-size:34px;color:var(--marrom)">receita da vó</span><small>Toque manuscrito · Caveat 500 · só palavra curta</small></div>
+  </div>
+  <div class="kitrow">
+    <div class="frame" style="--pw:640;--ph:300;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent">
+      <div class="bilhete" style="left:20px;top:20px;width:600px;height:260px"><h3 style="font-size:56px">Bilhete de receita</h3><div class="line"></div><span style="font-size:28px">texto principal de cada peça</span></div>
+    </div></div>
+    <div class="frame" style="--pw:240;--ph:240;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div class="selo" style="left:15px;top:15px">Bolo de<br>Família<small>BATEL</small></div></div></div>
+    <div class="frame" style="--pw:560;--ph:120;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div style="padding:20px"><span class="btn">Peça pelo WhatsApp</span></div></div></div>
+    <div class="frame" style="--pw:400;--ph:120;--k:.5;background:transparent;box-shadow:none"><div class="piece" style="background:transparent"><div class="logo" style="left:20px;top:20px">Pão Dourado <i>LOGO</i></div></div></div>
+  </div>
+</section>
+
+<!-- ===================== FEED ===================== -->
+<section>
+  <h2>Anúncios Meta — Feed 4:5 (1080 × 1350 px)</h2>
+  <p class="sub">Foto real ocupando o fundo, “bilhete de receita” no terço inferior, logo no canto inferior direito. Texto ocupando cerca de 20% da área (recomendação da agência).</p>
+  <div class="row">
+
+    <figure class="feed"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-330px"><b>FOTO REAL</b>Mãos da confeiteira finalizando um bolo · 45° · mesa de madeira</div></div>
+      <div class="selo" style="right:64px;top:64px">Bolo de<br>Família<small>BATEL</small></div>
+      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
+        <h3 style="font-size:76px">A receita da nossa família na festa da sua.</h3>
+        <div class="line"></div>
+        <span class="hand" style="font-size:58px;color:var(--marrom)">há 8 anos no Batel</span>
+      </div>
+      <div class="logo" style="right:110px;bottom:110px">Pão Dourado <i>LOGO</i></div>
+      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
+    </div></div>
+    <figcaption><b>F1 · Receita de Família</b> — topo/meio (anúncios T1/T2).<br>“há 8 anos no Batel” <span class="tag">CONFIRMAR C</span> sem confirmação: “padaria aqui do bairro”.</figcaption></figure>
+
+    <figure class="feed"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-300px"><b>FOTO REAL</b>Close do corte, fatia saindo, recheio visível</div></div>
+      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
+        <span class="hand" style="font-size:66px;color:var(--terracota)">[sabor]</span>
+        <h3 style="font-size:80px;margin-top:6px">Bolo de festa com gosto de casa</h3>
+        <div class="line" style="margin-bottom:0"></div>
+      </div>
+      <div class="logo" style="right:110px;bottom:110px">Pão Dourado <i>LOGO</i></div>
+      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
+    </div></div>
+    <figcaption><b>F2 · Corte e recheio</b> — topo/meio (anúncio T1).<br>Nome do sabor oficial a confirmar.</figcaption></figure>
+
+    <figure class="feed"><div class="frame"><div class="piece">
+      <div class="photo" style="left:0;right:0;top:0;height:640px"><div class="ph" style="font-size:30px"><b>FOTO REAL</b>Bolo inteiro de cima, pratinhos em volta</div></div>
+      <div class="bilhete" style="left:64px;right:64px;top:560px;bottom:64px">
+        <h3 style="font-size:72px">Preço claro, sem surpresa</h3>
+        <div class="line"></div>
+        <table class="mini">
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+        </table>
+        <div style="margin-top:34px"><span class="btn" style="font-size:36px">Veja a tabela completa</span></div>
+      </div>
+      <div class="logo" style="right:96px;bottom:96px;font-size:30px;padding:8px 16px">Pão Dourado</div>
+      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
+    </div></div>
+    <figcaption><b>F3 · Preço claro</b> — meio (anúncio M1). <span class="tag">CONFIRMAR D</span><br>Só com a tabela de preços real. “Sem surpresa” exige a taxa de entrega informada (CDC).</figcaption></figure>
+
+    <figure class="feed"><div class="frame"><div class="piece" style="background:var(--creme)">
+      <div style="position:absolute;left:64px;right:64px;top:80px">
+        <h3 class="serif" style="font-size:96px;color:var(--marrom);line-height:1.05">Pediu até meio-dia, chega hoje</h3>
+        <div class="line" style="height:6px;width:220px;background:var(--mel);margin:26px 0;border-radius:3px"></div>
+      </div>
+      <div class="photo" style="left:64px;right:64px;top:400px;height:560px;border-radius:24px"><div class="ph" style="font-size:30px"><b>FOTO REAL</b>Bolo na caixa, na mão de alguém na porta da loja</div></div>
+      <div style="position:absolute;left:64px;right:64px;top:1000px;display:flex;gap:20px;align-items:center;font-size:36px;color:var(--marrom)">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#5A3A22" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <span>Sabores do cardápio fixo · Batel e bairros vizinhos</span>
+      </div>
+      <div style="position:absolute;left:64px;top:1120px"><span class="btn">Peça pelo WhatsApp</span></div>
+      <div class="logo" style="right:64px;bottom:64px;font-size:30px;padding:8px 16px">Pão Dourado</div>
+      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
+    </div></div>
+    <figcaption><b>F4 · Pediu até meio-dia</b> — fundo (anúncio F1). <span class="tag">CONFIRMAR B e E</span><br>Só publicar após confirmar horário de corte, raio e a regra mesmo dia × 48 h.</figcaption></figure>
+
+    <figure class="feed"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-360px"><b>FOTO REAL DE CLIENTE</b>Cortando o bolo · com autorização por escrito</div></div>
+      <div class="bilhete" style="left:64px;right:64px;bottom:64px">
+        <div class="stars">★★★★★</div>
+        <p class="serif" style="font-size:52px;color:var(--marrom);margin:12px 0 6px;font-style:italic">“[citação real, até 45 caracteres]”</p>
+        <p style="font-size:32px;color:var(--grafite)">— [Nome], [bairro]</p>
+        <div class="line"></div>
+        <h3 style="font-size:64px">Aprovado pelas famílias do Batel</h3>
+      </div>
+      <div class="safe side" style="left:0"></div><div class="safe side" style="right:0"></div>
+    </div></div>
+    <figcaption><b>F5 · Na festa da sua família</b> — meio/remarketing (anúncio M2). <span class="tag">CONFIRMAR G</span><br>Depoimento real e autorizado. Nunca inventar.</figcaption></figure>
+
+  </div>
+</section>
+
+<!-- ===================== STORY ===================== -->
+<section>
+  <h2>Anúncios Meta — Story/Reels 9:16 (1080 × 1920 px)</h2>
+  <p class="sub">Topo (250 px) e base (340 px) livres de texto. S1 e S3 são vídeos de 6–15 s: aqui aparece o quadro principal e a sequência de cenas.</p>
+  <div class="row">
+
+    <figure class="story"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph"><b>VÍDEO REAL · 6–15 s</b>0–2 s: mãos espalhando cobertura (sem texto)<br>3–8 s: corte → fatia no prato<br>Final: frase + logo</div></div>
+      <div style="position:absolute;left:64px;top:330px;background:var(--creme);border-radius:999px;padding:14px 34px"><span class="hand" style="font-size:56px;color:var(--marrom)">Receita de Família</span></div>
+      <div class="bilhete" style="left:64px;right:64px;bottom:380px"><h3 style="font-size:78px">A receita da nossa família na festa da sua.</h3><div class="line"></div><span style="font-size:34px;color:var(--marrom)">Pão Dourado · Batel</span></div>
+      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
+      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres (botão nativo)</span></div>
+    </div></div>
+    <figcaption><b>S1 · Receita de Família</b> (vídeo) — topo.<br>Legenda queimada na tela; a maioria assiste sem som.</figcaption></figure>
+
+    <figure class="story"><div class="frame"><div class="piece">
+      <div class="photo" style="left:0;right:0;top:0;height:900px"><div class="ph" style="margin-top:120px"><b>FOTO REAL</b>Bolo inteiro</div></div>
+      <div class="bilhete" style="left:64px;right:64px;top:780px;bottom:380px">
+        <h3 style="font-size:96px">Serve quantos?</h3><div class="line"></div>
+        <table class="mini" style="font-size:40px">
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+          <tr><td>Serve [N] pessoas</td><td>[R$ —]</td></tr>
+        </table>
+        <p style="font-size:36px;margin:26px 0;color:var(--marrom)">Preço claro, sem surpresa</p>
+        <span class="btn">Peça pelo WhatsApp</span>
+      </div>
+      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
+      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres</span></div>
+    </div></div>
+    <figcaption><b>S2 · Tabela</b> (imagem) — meio. <span class="tag">CONFIRMAR D</span></figcaption></figure>
+
+    <figure class="story"><div class="frame"><div class="piece" style="background:var(--marrom)">
+      <div style="position:absolute;left:64px;right:64px;top:300px">
+        <h3 class="serif" style="font-size:120px;color:var(--creme);line-height:1.02">Pediu até meio-dia, chega hoje</h3>
+      </div>
+      <div class="photo" style="left:64px;right:64px;top:820px;height:480px;border-radius:24px"><div class="ph" style="font-size:30px"><b>VÍDEO REAL · 6–10 s</b>Relógio da loja 11h50 → caixa fechando → entrega na porta</div></div>
+      <p style="position:absolute;left:64px;right:64px;top:1340px;font-size:38px;color:var(--creme)">Sabores do cardápio fixo · Batel e bairros vizinhos</p>
+      <div style="position:absolute;left:64px;top:1440px"><span class="btn">Peça pelo WhatsApp</span></div>
+      <div class="safe band" style="top:0;height:250px"><span>250 px livres</span></div>
+      <div class="safe band" style="bottom:0;height:340px"><span>340 px livres</span></div>
+    </div></div>
+    <figcaption><b>S3 · Mesmo dia</b> (vídeo) — fundo. <span class="tag">CONFIRMAR B e E</span></figcaption></figure>
+
+  </div>
+</section>
+
+<!-- ===================== REELS ===================== -->
+<section>
+  <h2>Capas de Reels (1080 × 1920 px)</h2>
+  <p class="sub">Título e produto no centro, dentro do corte 3:4 da grade do perfil (contorno azul nas áreas seguras). A cor da faixa identifica a série.</p>
+  <div class="row">
+    <!-- série 1 -->
+    <figure class="story"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>QUADRO DO VÍDEO</b></div></div>
+      <div style="position:absolute;left:0;right:0;top:720px;background:var(--creme);padding:40px 64px;text-align:center">
+        <span class="hand" style="font-size:56px;color:var(--terracota)">receita de família</span>
+        <h3 class="serif" style="font-size:88px;color:var(--marrom);line-height:1.05;margin-top:6px">O bolo de nozes da Tia [nome]</h3>
+      </div>
+      <div class="logo" style="left:50%;transform:translateX(-50%);top:1160px;font-size:30px;padding:8px 16px">Pão Dourado</div>
+      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
+    </div></div>
+    <figcaption><b>Série “Receita de Família”</b> — pilar 1 · faixa creme.</figcaption></figure>
+    <!-- série 2 -->
+    <figure class="story"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>QUADRO DO VÍDEO</b></div></div>
+      <div style="position:absolute;left:0;right:0;top:720px;background:var(--marrom);padding:40px 64px;text-align:center">
+        <span class="hand" style="font-size:56px;color:var(--mel)">sem complicação</span>
+        <h3 class="serif" style="font-size:92px;color:var(--creme);line-height:1.05;margin-top:6px">Como pedir em 4 passos</h3>
+      </div>
+      <div class="logo" style="left:50%;transform:translateX(-50%);top:1120px;font-size:30px;padding:8px 16px">Pão Dourado</div>
+      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
+    </div></div>
+    <figcaption><b>Série “Festa sem complicação”</b> — pilar 2 · faixa marrom.</figcaption></figure>
+    <!-- série 3 -->
+    <figure class="story"><div class="frame"><div class="piece">
+      <div class="photo" style="inset:0"><div class="ph" style="margin-top:-900px;font-size:28px"><b>FOTO DE CLIENTE (autorizada)</b></div></div>
+      <div style="position:absolute;left:0;right:0;top:720px;background:var(--salvia);padding:40px 64px;text-align:center">
+        <span class="hand" style="font-size:56px;color:var(--branco)">na festa de vocês</span>
+        <h3 class="serif" style="font-size:80px;color:var(--branco);line-height:1.05;margin-top:6px">Os 80 anos da Dona [nome]</h3>
+      </div>
+      <div class="logo" style="left:50%;transform:translateX(-50%);top:1160px;font-size:30px;padding:8px 16px">Pão Dourado</div>
+      <div class="safe crop" style="left:0;right:0;top:240px;height:1440px"><span>corte da grade 3:4</span></div>
+    </div></div>
+    <figcaption><b>Série “Na festa da sua família”</b> — pilar 3 · faixa sálvia.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ===================== DESTAQUES ===================== -->
+<section>
+  <h2>Destaques do Instagram</h2>
+  <p class="sub">Arquivo 1080 × 1920; o Instagram mostra só o círculo central. Fundo creme, ícone de linha marrom, sem texto (o nome fica embaixo).</p>
+  <div class="row" id="highlights" style="gap:34px"></div>
+</section>
+
+<!-- ===================== CARTÃO ===================== -->
+<section>
+  <h2>Cartão manuscrito — vai em toda encomenda (10 × 7 cm)</h2>
+  <p class="sub">Papel kraft ou pólen 240–300 g, fosco. Frente impressa; no verso, metade para escrever à mão e metade com QR para avaliação no Google.</p>
+  <div class="row">
+    <figure class="card"><div class="frame"><div class="piece" style="background:#E7D3AE">
+      <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 120px">
+        <p class="serif" style="font-size:66px;color:var(--marrom);line-height:1.18">Feito com a receita da nossa família para a festa da sua.</p>
+        <div style="height:5px;width:200px;background:var(--mel);border-radius:3px;margin:40px 0 34px"></div>
+        <div class="logo" style="position:static;font-size:34px;padding:8px 18px">Pão Dourado</div>
+      </div>
+    </div></div><figcaption><b>Frente</b> (impressa).</figcaption></figure>
+
+    <figure class="card"><div class="frame"><div class="piece" style="background:#E7D3AE">
+      <div style="position:absolute;left:70px;top:90px;width:620px">
+        <p class="hand" style="font-size:50px;color:#3b3a6b;line-height:72px;background:repeating-linear-gradient(transparent 0 70px,rgba(200,146,58,.45) 70px 72px)">Mariana, esse bolo saiu do nosso forno com muito carinho. Que ele vire uma boa lembrança da festa! Joana, da Pão Dourado.</p>
+        <p style="font-size:22px;color:#7a6f64;margin-top:20px">↑ exemplo de texto escrito à mão (variação 2 do 03-copy.md)</p>
+      </div>
+      <div style="position:absolute;right:70px;top:80px;width:380px;text-align:center;color:var(--grafite)">
+        <div class="qr" style="width:300px;height:300px;margin:0 auto"></div>
+        <p style="font-weight:700;font-size:32px;margin-top:22px;color:var(--marrom)">Gostou? Conta pra gente!</p>
+        <p style="font-size:23px;line-height:1.35;margin-top:10px">Marque @paodourado nas fotos da festa e deixe sua avaliação no Google</p>
+        <p style="font-size:21px;line-height:1.35;margin-top:12px;font-style:italic">Obrigada por deixar a gente fazer parte desse dia.</p>
+      </div>
+    </div></div><figcaption><b>Verso</b> — QR para avaliação no Google (mín. 2,5 × 2,5 cm). Caneta marrom ou preta, 0,5–0,8 mm.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ===================== BALCÃO ===================== -->
+<section>
+  <h2>Display de balcão A5 com QR code (14,8 × 21 cm)</h2>
+  <p class="sub">Ao lado do caixa e da vitrine de bolos, em suporte acrílico em L ou cavalete de madeira.</p>
+  <div class="row">
+    <figure class="a5"><div class="frame"><div class="piece">
+      <div style="position:absolute;left:120px;right:120px;top:120px">
+        <h3 class="serif" style="font-size:170px;color:var(--marrom);line-height:1">Tem festa chegando?</h3>
+        <p style="font-size:56px;margin-top:34px;line-height:1.3;color:var(--grafite)">Bolos e tortas, doces e salgadas, sob encomenda, com as receitas da nossa família.</p>
+      </div>
+      <div class="photo" style="left:0;right:0;top:640px;height:640px"><div class="ph"><b>FOTO REAL</b>Bolo inteiro</div></div>
+      <div style="position:absolute;left:120px;right:120px;top:1340px;background:var(--branco);border-radius:24px;padding:36px 50px">
+        <p class="serif" style="font-size:66px;color:var(--marrom)">Serve quantos?</p>
+        <table class="mini" style="font-size:44px;margin-top:10px">
+          <tr style="font-weight:700;color:var(--grafite)"><td>Tamanho</td><td style="text-align:center">Serve</td><td>Preço</td></tr>
+          <tr><td>[P]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
+          <tr><td>[M]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
+          <tr><td>[G]</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
+          <tr><td>Torta salgada</td><td style="text-align:center">[N]</td><td>[R$ —]</td></tr>
+        </table>
+      </div>
+      <div style="position:absolute;left:120px;right:120px;top:1920px;display:flex;gap:50px;align-items:center">
+        <div class="qr" style="width:340px;height:340px;flex:none;border:20px solid #fff"></div>
+        <div>
+          <p style="font-size:60px;font-weight:700;color:var(--marrom);line-height:1.15">Aponte a câmera e encomende pelo WhatsApp</p>
+          <p style="font-size:40px;margin-top:16px">(ou peça aqui mesmo, no balcão, que a gente anota)</p>
+          <p style="font-size:38px;margin-top:26px;line-height:1.35">⏱ Pediu até meio-dia, chega hoje (sabores do cardápio fixo)<br>Bolos personalizados: [48 h] de antecedência</p>
+        </div>
+      </div>
+      <p style="position:absolute;left:120px;right:520px;bottom:50px;font-size:30px;color:var(--grafite)">Informações sobre alérgenos com a nossa equipe. Nossos bolos contêm [glúten, lactose, ovos]. · @paodourado</p>
+      <div class="logo" style="right:120px;bottom:40px;font-size:40px">Pão Dourado</div>
+    </div></div>
+    <figcaption><b>Display A5</b> — <span class="tag">CONFIRMAR D</span><span class="tag">B e E</span><span class="tag">F</span><br>QR estático para <code>wa.me/55DDDNUMERO?text=Oi! Vi o cartaz na loja…</code> (marca a origem “Balcão”). Testar em 3 celulares depois de impresso.</figcaption></figure>
+  </div>
+</section>
+
+<script>
+document.getElementById('safe').addEventListener('change',e=>document.body.classList.toggle('showsafe',e.target.checked));
+
+// QR de exemplo (padrão decorativo, NÃO escaneável)
+document.querySelectorAll('.qr').forEach(el=>{
+  const n=25,c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d');
+  x.fillStyle='#fff';x.fillRect(0,0,n,n);x.fillStyle='#2E2A26';
+  let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(r()>.52)x.fillRect(i,j,1,1);
+  [[0,0],[n-7,0],[0,n-7]].forEach(([a,b])=>{x.fillStyle='#2E2A26';x.fillRect(a,b,7,7);x.fillStyle='#fff';x.fillRect(a+1,b+1,5,5);x.fillStyle='#2E2A26';x.fillRect(a+2,b+2,3,3)});
+  el.style.background=`url(${c.toDataURL()}) center/100% 100% no-repeat`;el.style.imageRendering='pixelated';
+  el.style.position='relative';
+  el.insertAdjacentHTML('beforeend','<span style="position:absolute;inset:auto 0 -1.6em 0;font-size:12px;color:#7a6f64">QR de exemplo</span>');
+});
+
+// Destaques
+const icons={
+ 'Encomendas':'<path d="M5 20h14v-7H5z"/><path d="M5 16c2 1.5 4-1.5 7 0s5-1.5 7 0"/><path d="M12 13V9"/><path d="M12 7c-1-1 0-2.5 0-3 0 .5 1 2 0 3z"/>',
+ 'Tabela':'<path d="M4 18 12 6l8 12z"/><path d="M4 18h16"/><text x="14.5" y="22.5" font-size="6" fill="#5A3A22" stroke="none" font-family="Nunito Sans" font-weight="700">R$</text>',
+ 'Entrega':'<path d="M6 9h12l-1 11H7z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/>',
+ 'Clientes':'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
+ 'Receitas':'<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M8 9h8M8 12h8M8 15h4"/><path d="M15 17c2-3 4-2 4-2s-1 3-4 2z" stroke="#8A9A7B"/>',
+ 'A Padaria':'<path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/>'
+};
+const hl=document.getElementById('highlights');
+for(const [nome,svg] of Object.entries(icons)){
+  hl.insertAdjacentHTML('beforeend',`<figure style="align-items:center">
+   <div style="width:108px;height:108px;border-radius:50%;background:var(--creme);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff,0 0 0 4px #cbbfae">
+     <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#5A3A22" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${svg}</svg></div>
+   <figcaption style="text-align:center">${nome}${nome==='A Padaria'?'<br><small>(opcional)</small>':''}</figcaption></figure>`);
+}
+</script>
+</body>
+</html>
