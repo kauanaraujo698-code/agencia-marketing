@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:transparent;font-family:Geist,Inter,sans-serif;color:#fff}
+.ov{width:1080px;height:1920px;position:relative;overflow:hidden}
+.grad{position:absolute;left:0;right:0;bottom:0;height:760px;background:linear-gradient(to top,rgba(12,10,9,.82),rgba(12,10,9,.45) 45%,rgba(12,10,9,0))}
+.topg{position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(to bottom,rgba(12,10,9,.45),rgba(12,10,9,0))}
+.lbl{position:absolute;left:84px;right:84px;bottom:250px}
+.k{font-size:26px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:#E9D3A8;display:flex;align-items:center;gap:22px}
+.k:before{content:"";width:56px;height:2px;background:#E9D3A8}
+.t{font-family:"Instrument Serif",serif;font-size:132px;line-height:.95;margin-top:26px;letter-spacing:-.01em}
+.s{font-size:36px;font-weight:300;margin-top:26px;opacity:.92}
+.ai{position:absolute;left:84px;bottom:92px;font-size:21px;font-weight:400;opacity:.62;letter-spacing:.02em}
+.idx{position:absolute;right:84px;top:96px;font-size:24px;letter-spacing:.2em;font-weight:500;opacity:.85}
+/* intro */
+.intro .head{position:absolute;left:84px;right:84px;top:170px}
+.intro .t{font-size:150px}
+.intro .feat{position:absolute;left:84px;right:84px;top:1470px;display:flex;flex-direction:column;gap:22px}
+.intro .feat div{font-size:36px;font-weight:300;display:flex;gap:20px;align-items:center}
+.intro .feat div:before{content:"";width:10px;height:10px;border-radius:50%;background:#E9D3A8}
+/* end */
+.end{background:#14110F}
+.end .c{position:absolute;left:84px;right:84px;top:520px}
+.end .t{font-size:170px}
+.end .cta{margin-top:90px;border-top:1px solid rgba(233,211,168,.4);padding-top:50px}
+.end .cta .a{font-size:28px;letter-spacing:.3em;text-transform:uppercase;color:#E9D3A8;font-weight:500}
+.end .cta .b{font-size:72px;font-weight:500;margin-top:18px;letter-spacing:.01em}
+.end .disc{position:absolute;left:84px;right:84px;bottom:120px;font-size:24px;line-height:1.5;opacity:.55;font-weight:300}
+</style></head><body>
+<div id="intro" class="ov intro"><div class="head"><div class="k">À venda</div><div class="t">Sobrados<br><i>novos</i></div></div>
+ <div class="feat"><div>Dois pavimentos</div><div>Porcelanato em toda a casa</div><div>Área frontal com piso intertravado</div></div></div>
+<div id="end" class="ov end"><div class="c"><div class="k">Visitas</div><div class="t">Agende<br><i>sua visita</i></div>
+ <div class="cta"><div class="a">WhatsApp</div><div class="b">CONTATO_AQUI</div></div></div>
+ <div class="disc">Vídeo feito a partir de fotos reais do imóvel. Movimento de câmera gerado por IA; os ambientes não foram alterados.</div></div>
+<script>
+const S=[["02","Área frontal","Varanda coberta e piso intertravado",0],["03","Sala","Luz natural e lavabo no térreo",0],["04","Cozinha","Com área de serviço e saída para o quintal",1],["05","Escada","Acesso ao pavimento superior",1],["06","Quarto","Janela ampla e luz natural",1],["07","Banheiro","Gabinete, espelheira e janela",0]];
+for(const [n,t,s,ai] of S){const d=document.createElement('div');d.className='ov';d.id='s'+n;
+d.innerHTML=`<div class="topg"></div><div class="grad"></div><div class="idx">${n} / 07</div><div class="lbl"><div class="k">Sobrado novo · à venda</div><div class="t">${t}</div><div class="s">${s}</div></div><div class="ai">${ai?"Movimento gerado por IA a partir de foto real":"Foto real do imóvel"}</div>`;
+document.body.appendChild(d)}
+</script></body></html>
